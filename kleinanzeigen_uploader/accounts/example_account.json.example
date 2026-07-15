@@ -1,0 +1,12 @@
+[
+  {
+    "name": "refresh_token",
+    "value": "YOUR_REFRESH_TOKEN_HERE",
+    "domain": ".kleinanzeigen.de"
+  },
+  {
+    "name": "access_token",
+    "value": "OPTIONAL_FALLBACK_ACCESS_TOKEN",
+    "domain": ".kleinanzeigen.de"
+  }
+]
