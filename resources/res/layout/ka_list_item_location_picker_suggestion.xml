@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="?attr/selectableItemBackground"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/spacing_1x"
+    android:layout_marginBottom="@dimen/spacing_1x"
+    android:layout_marginStart="@dimen/spacing_1x"
+    android:layout_marginVertical="@dimen/spacing_1x">
+    <ImageView
+        android:id="@+id/location_picker_suggestion_item_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_24_line_location_pin"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/kds_sema_color_on_background_nonessential"/>
+    <TextView
+        android:id="@+id/location_picker_suggestion_name"
+        android:layout_width="@dimen/ka_match_constraint"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/spacing_1x"
+        app:layout_constraintBottom_toBottomOf="@+id/location_picker_suggestion_item_icon"
+        app:layout_constraintStart_toEndOf="@+id/location_picker_suggestion_item_icon"
+        app:layout_constraintTop_toTopOf="@+id/location_picker_suggestion_item_icon"
+        style="@style/Text.Body.Regular"/>
+    <View
+        android:id="@+id/location_picker_item_location_divider"
+        android:layout_marginTop="@dimen/spacing_1x"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/location_picker_suggestion_item_icon"
+        style="@style/LayoutSeparatorHorizontal"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

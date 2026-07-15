@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ebk.design.android.bottom_sheet.BottomSheetContentLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/ka_kyc_public_profile_badge_info_title_1"
+            style="@style/Text.Title"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_0_5x"
+            android:text="@string/ka_kyc_public_profile_badge_info_description_1"
+            style="@style/Text.Body"/>
+        <TextView
+            android:id="@+id/nudge_title"
+            android:visibility="invisible"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_1x"
+            android:text="@string/ka_kyc_public_profile_badge_info_title_2"
+            style="@style/Text.Title"/>
+        <TextView
+            android:id="@+id/nudge_description"
+            android:visibility="invisible"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_0_5x"
+            android:text="@string/ka_kyc_public_profile_badge_info_description_2"
+            style="@style/Text.Body"/>
+    </LinearLayout>
+</ebk.design.android.bottom_sheet.BottomSheetContentLayout>

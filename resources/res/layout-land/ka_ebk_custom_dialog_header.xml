@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/ebk_dialog_header"
+    android:background="@color/kds_sema_color_primary"
+    android:layout_width="match_parent"
+    android:layout_height="?android:attr/actionBarSize">
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/ebk_dialog_icon"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_margin="@dimen/spacing_2x"
+        android:contentDescription="@string/ka_gbl_done"
+        app:lottie_autoPlay="true"
+        app:lottie_colorFilter="@color/kds_sema_color_on_primary"
+        app:lottie_loop="true"/>
+    <TextView
+        android:textColor="@color/kds_sema_color_on_primary"
+        android:gravity="left"
+        android:id="@+id/ebk_dialog_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Text.Body.Regular.Strong"/>
+</LinearLayout>

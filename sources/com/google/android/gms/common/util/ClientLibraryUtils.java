@@ -1,0 +1,38 @@
+package com.google.android.gms.common.util;
+
+import android.content.Context;
+import android.content.pm.ApplicationInfo;
+import android.content.pm.PackageInfo;
+import android.content.pm.PackageManager;
+import android.os.Bundle;
+import com.google.android.gms.common.wrappers.Wrappers;
+import com.google.android.gms.fido.fido2.api.common.UserVerificationMethods;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes3.dex */
+public class ClientLibraryUtils {
+    private ClientLibraryUtils() {
+    }
+
+    public static int getClientVersion(Context context, String str) {
+        ApplicationInfo applicationInfo;
+        Bundle bundle;
+        PackageInfo packageInfo = getPackageInfo(context, str);
+        if (packageInfo == null || (applicationInfo = packageInfo.applicationInfo) == null || (bundle = applicationInfo.metaData) == null) {
+            return -1;
+        }
+        return bundle.getInt("com.google.android.gms.version", -1);
+    }
+
+    public static PackageInfo getPackageInfo(Context context, String str) {
+        try {
+            return Wrappers.packageManager(context).getPackageInfo(str, UserVerificationMethods.USER_VERIFY_PATTERN);
+        } catch (PackageManager.NameNotFoundException unused) {
+            return null;
+        }
+    }
+
+    public static boolean isPackageSide() {
+        return false;
+    }
+}

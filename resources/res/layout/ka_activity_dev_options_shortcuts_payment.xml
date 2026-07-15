@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include layout="@layout/ka_include_toolbar"/>
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/CardStyle.ListItem">
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_payment_add_address"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_payment_page_add_address"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_payment_show_address_picker"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_payment_page_address_picker"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_payment_show_address_picker_expanded"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_payment_page_address_picker_expanded"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_payment_dispute_buyer"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_payment_page_dispute_buyer"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_payment_dispute_seller"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_payment_page_dispute_seller"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_payment_intro_buyer"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_payment_page_intro_buyer"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_payment_intro_seller"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_payment_page_intro_seller"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:textColor="@color/kds_sema_color_on_surface"
+                        android:paddingBottom="@dimen/spacing_1x"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/ka_dev_options_payment_page_dispute_timeline"/>
+                    <EditText
+                        android:id="@+id/dev_options_dispute_id_input"
+                        android:paddingBottom="@dimen/spacing_1x"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="@string/ka_dev_options_dispute_id_hint"
+                        android:inputType="text"/>
+                    <Button
+                        android:id="@+id/dev_options_payment_dispute_timeline"
+                        android:visibility="gone"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/ka_dev_options_payment_page_dispute_timeline"/>
+                </LinearLayout>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

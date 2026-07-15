@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textColor="@color/kds_sema_color_on_surface_nonessential"
+    android:gravity="center_horizontal"
+    android:id="@+id/hint_text"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/spacing_0_5x"
+    android:text="@string/ka_my_ads_search_detailed_hint"
+    android:includeFontPadding="false"
+    android:paddingStart="28dp"
+    android:paddingEnd="28dp"
+    style="@style/Text.Body.Regular"/>

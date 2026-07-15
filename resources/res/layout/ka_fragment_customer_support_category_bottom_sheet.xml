@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ebk.design.android.bottom_sheet.BottomSheetContentLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/customer_support_category_bottom_sheet_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:actionLeftText="@string/ka_help_customer_support_bottom_sheet_cancel">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/customer_support_category_bottom_sheet_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/>
+</ebk.design.android.bottom_sheet.BottomSheetContentLayout>

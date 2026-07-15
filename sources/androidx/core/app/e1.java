@@ -1,0 +1,11 @@
+package androidx.core.app;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes.dex */
+public final class e1 {
+    public final boolean a;
+
+    public e1(boolean z) {
+        this.a = z;
+    }
+}

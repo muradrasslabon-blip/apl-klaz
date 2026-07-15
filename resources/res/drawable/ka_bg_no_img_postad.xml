@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:height="@dimen/ka_post_ad_image_thumbnail_height"
+        android:width="@dimen/ka_post_ad_image_thumbnail_height">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/kds_sema_color_surface_subdued"/>
+        </shape>
+    </item>
+    <item
+        android:gravity="center"
+        android:height="32dp"
+        android:width="32dp"
+        android:drawable="@drawable/ka_no_image_tinted"/>
+</layer-list>

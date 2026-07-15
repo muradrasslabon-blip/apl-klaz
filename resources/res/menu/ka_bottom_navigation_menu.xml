@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@drawable/ic_24_selector_search"
+        android:id="@+id/home"
+        android:title="@string/ka_saved_searches_tab_title"
+        android:contentDescription="@string/ka_saved_searches_tab_title"/>
+    <item
+        android:icon="@drawable/ic_24_selector_watchlist"
+        android:id="@+id/favorites"
+        android:title="@string/ka_favorites_title"
+        android:contentDescription="@string/ka_favorites_title"/>
+    <item
+        android:icon="@drawable/ic_24_selector_create_ad"
+        android:id="@+id/create_ad"
+        android:title="@string/ka_post_ad_title"
+        android:contentDescription="@string/ka_post_ad_title"/>
+    <item
+        android:icon="@drawable/ic_24_selector_chat"
+        android:id="@+id/new_messages"
+        android:title="@string/ka_conversations_title"
+        android:contentDescription="@string/ka_conversations_title"/>
+    <item
+        android:icon="@drawable/ic_24_selector_my"
+        android:id="@+id/my"
+        android:title="@string/ka_manage_ads_bottom_nav"
+        android:contentDescription="@string/ka_manage_ads_bottom_nav"/>
+</menu>

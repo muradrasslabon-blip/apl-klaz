@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="design_snackbar_text_max_lines">1</integer>
+    <integer name="ka_default_grid_column_count">2</integer>
+    <integer name="ka_image_size_list_thumbnail_id">12</integer>
+    <integer name="ka_image_size_preview_id">59</integer>
+</resources>

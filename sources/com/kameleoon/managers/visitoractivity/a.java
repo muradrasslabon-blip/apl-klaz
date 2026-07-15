@@ -1,0 +1,14 @@
+package com.kameleoon.managers.visitoractivity;
+
+import java.util.concurrent.ThreadFactory;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes5.dex */
+public final /* synthetic */ class a implements ThreadFactory {
+    @Override // java.util.concurrent.ThreadFactory
+    public final Thread newThread(Runnable runnable) {
+        Thread thread = new Thread(runnable, "VisitorActivityTimer");
+        thread.setDaemon(true);
+        return thread;
+    }
+}

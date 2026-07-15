@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/bg_selectable_background_surface"
+    android:paddingTop="@dimen/spacing_2x"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    style="@style/PaymentStatusStateBaseContainerStyle">
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/image_view_status_header_ad_thumbnail"
+        android:layout_width="96dp"
+        android:layout_height="72dp"
+        android:scaleType="fitCenter"
+        android:contentDescription="@string/ka_store_overview_thumbnail"
+        android:layout_marginStart="@dimen/spacing_2x"
+        app:layout_constraintCircleRadius="@dimen/kds_sema_border_radius_small"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearanceOverlay="@style/PaymentStatusHeaderRoundedCornersImageView"
+        app:srcCompat="@drawable/ka_image_placeholder_circle"/>
+    <TextView
+        android:id="@+id/text_view_status_header_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_1x"
+        android:layout_marginEnd="@dimen/spacing_1x"
+        app:layout_constraintEnd_toStartOf="@+id/image_view_status_header_right_arrow"
+        app:layout_constraintStart_toEndOf="@+id/image_view_status_header_ad_thumbnail"
+        app:layout_constraintTop_toTopOf="@+id/image_view_status_header_ad_thumbnail"
+        style="@style/Text.Body.Regular.Strong"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/image_view_status_header_right_arrow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/spacing_2x"
+        app:layout_constraintBottom_toBottomOf="@+id/image_view_status_header_ad_thumbnail"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/image_view_status_header_ad_thumbnail"
+        app:srcCompat="@drawable/ic_12_line_arrow_right"
+        app:tint="@color/kds_sema_color_on_surface_nonessential"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

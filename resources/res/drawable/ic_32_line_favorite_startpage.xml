@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="33dp"
+    android:width="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="33">
+    <path
+        android:fillColor="@color/kds_sema_color_surface"
+        android:pathData="M16,16.09m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0"
+        android:fillAlpha="0.8"/>
+    <path
+        android:fillColor="@color/kds_sema_color_on_surface_nonessential"
+        android:pathData="M15.042,9.856L14.969,9.787C13.222,8.146 10.516,8.191 8.82,9.926C7.107,11.679 7.06,14.507 8.684,16.317L8.751,16.392L15.637,23.438C15.835,23.64 16.165,23.64 16.362,23.438L23.249,16.391L23.316,16.317C24.94,14.507 24.893,11.679 23.18,9.926C21.484,8.191 18.778,8.147 17.031,9.787L16.959,9.855L16.041,10.794H16L15.959,10.794L15.042,9.856ZM16.004,8.694C18.344,6.495 21.985,6.557 24.253,8.878C26.521,11.199 26.581,14.924 24.432,17.319L24.436,17.323L17.435,24.487C16.65,25.291 15.35,25.291 14.565,24.487L7.564,17.323L7.568,17.319C5.419,14.924 5.479,11.199 7.747,8.878C10.015,6.557 13.656,6.495 15.996,8.694L16,8.69L16.004,8.694Z"/>
+</vector>

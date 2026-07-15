@@ -1,0 +1,992 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="2026200101"
+    android:versionName="2026.20.1"
+    android:compileSdkVersion="36"
+    android:compileSdkVersionCodename="16"
+    android:requiredSplitTypes="base__abi,base__density"
+    android:splitTypes=""
+    package="com.ebay.kleinanzeigen"
+    platformBuildVersionCode="36"
+    platformBuildVersionName="16">
+    <uses-sdk
+        android:minSdkVersion="32"
+        android:targetSdkVersion="35"/>
+    <queries>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <package android:name="com.whatsapp"/>
+        <package android:name="com.twitter.android"/>
+        <package android:name="com.facebook.katana"/>
+        <package android:name="com.facebook.orca"/>
+        <package android:name="com.google.android.apps.translate"/>
+        <package android:name="com.deepl.mobiletranslator"/>
+        <package android:name="ru.yandex.translate"/>
+        <package android:name="com.naver.labs.translator"/>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.INSERT"/>
+            <data android:mimeType="vnd.android.cursor.dir/event"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="sms"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.DIAL"/>
+            <data android:path="tel:"/>
+        </intent>
+        <package android:name="com.google.android.apps.maps"/>
+        <intent>
+            <action android:name="android.media.browse.MediaBrowserService"/>
+        </intent>
+        <package android:name="com.google.android.webview"/>
+        <package android:name="com.android.webview"/>
+    </queries>
+    <uses-feature
+        android:glEsVersion="0x20000"
+        android:required="true"/>
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false"/>
+    <uses-feature
+        android:name="android.hardware.location"
+        android:required="false"/>
+    <uses-feature
+        android:name="android.hardware.location.gps"
+        android:required="false"/>
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false"/>
+    <uses-feature
+        android:name="android.hardware.wifi"
+        android:required="false"/>
+    <uses-feature
+        android:name="android.hardware.touchscreen"
+        android:required="false"/>
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.FLASHLIGHT"/>
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28"/>
+    <uses-feature
+        android:name="android.hardware.screen.portrait"
+        android:required="false"/>
+    <uses-feature
+        android:name="android.hardware.camera2"
+        android:required="false"/>
+    <uses-feature
+        android:name="android.hardware.sensor.accelerometer"
+        android:required="false"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_TOPICS"/>
+    <uses-permission android:name="android.permission.HIDE_OVERLAY_WINDOWS"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <permission
+        android:name="com.ebay.kleinanzeigen.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.ebay.kleinanzeigen.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <application
+        android:theme="@style/Theme.Ebk"
+        android:label="@string/ka_gbl_app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:name="ebk.Main"
+        android:testOnly="false"
+        android:allowBackup="false"
+        android:hardwareAccelerated="true"
+        android:largeHeap="true"
+        android:supportsRtl="false"
+        android:extractNativeLibs="false"
+        android:fullBackupContent="false"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:dataExtractionRules="@xml/data_extraction_rules">
+        <activity
+            android:theme="@style/Theme.Ebk.SplashScreen"
+            android:name="ebk.ui.plp.ProBookingFunnelActivity"
+            android:launchMode="singleTop"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="ebk.ui.post_ad.PostAdActivity"
+            android:windowSoftInputMode="adjustResize|stateHidden"/>
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false"/>
+        <meta-data
+            android:name="android.max_aspect"
+            android:value="2.1"/>
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/ka_maps_api_key"/>
+        <meta-data
+            android:name="com.google.android.gms.ads.AD_MANAGER_APP"
+            android:value="true"/>
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-5084485309570664~5047286009"/>
+        <meta-data
+            android:name="com.google.android.gms.ads.flag.NATIVE_AD_DEBUGGER_ENABLED"
+            android:value="false"/>
+        <meta-data
+            android:name="google_analytics_default_allow_ad_personalization_signals"
+            android:value="false"/>
+        <meta-data
+            android:name="google_analytics_automatic_screen_reporting_enabled"
+            android:value="false"/>
+        <meta-data
+            android:name="google_analytics_default_allow_analytics_storage"
+            android:value="false"/>
+        <meta-data
+            android:name="google_analytics_default_allow_ad_storage"
+            android:value="false"/>
+        <meta-data
+            android:name="google_analytics_default_allow_ad_user_data"
+            android:value="false"/>
+        <meta-data
+            android:name="com.google.android.gms.wallet.api.enabled"
+            android:value="true"/>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:exported="false"
+            android:authorities="com.ebay.kleinanzeigen.provider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths"/>
+        </provider>
+        <activity
+            android:name="ebk.ui.bottom_nav.BottomNavigationActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustPan|stateAlwaysHidden">
+            <intent-filter android:label="@string/ka_post_ad_navtitle">
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+            <intent-filter android:label="@string/ka_post_ad_navtitle">
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="ebayk"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="www.ebay-kleinanzeigen.de"/>
+                <data android:host="www.kleinanzeigen.de"/>
+                <data android:pathPattern="/"/>
+                <data android:pathPrefix="/stadt"/>
+                <data android:pathPrefix="/anzeigen"/>
+                <data android:pathPrefix="/s-"/>
+                <data android:pathPrefix="/m-meine-anzeigen"/>
+                <data android:pathPrefix="/m-login-bestaetigen"/>
+                <data android:pathPrefix="/m-login-ablehnen"/>
+                <data android:pathPrefix="/p-anzeige-bearbeiten"/>
+                <data android:pathPrefix="/m-bestellung-aufnehmen"/>
+                <data android:pathPrefix="/p-anzeige-aufgeben"/>
+                <data android:pathPrefix="/pro/"/>
+                <data android:pathPrefix="/m-nachrichten"/>
+                <data android:pathPrefix="/m-verifikation"/>
+                <data android:pathPrefix="/m-passwort-vergessen"/>
+                <data android:pathPrefix="/m-passwort-erneuern"/>
+                <data android:pathPrefix="/m-einstellungen"/>
+                <data android:pathPrefix="/m-gutschein"/>
+                <data android:pathPrefix="/m-green-sunday.html"/>
+                <data android:pathPrefix="/maklerempfehlung"/>
+                <data android:pathPrefix="/m-pro"/>
+                <data android:pathPrefix="/entwurf"/>
+                <data android:pathPrefix="/m-benutzer-aktivieren"/>
+                <data android:pathPrefix="/m-benutzer-verifizieren"/>
+                <data android:pathPrefix="/m-benutzer-anmeldung"/>
+                <data android:pathPrefix="/m-merkliste"/>
+                <data android:pathPrefix="/m-meine-suchen"/>
+                <data android:pathPrefix="/m-meine-nutzer"/>
+                <data android:pathPrefix="/m-einloggen"/>
+                <data android:pathPrefix="/loesungscenter.html"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="kleinanzeigen.go.link"/>
+                <data android:pathPattern="/"/>
+                <data android:pathPattern="/*"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="ebk.ui.payment.promotion.PromotionInterstitialActivity"/>
+        <activity
+            android:name="ebk.ui.vip.VIPComposeActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="ebayk-vip"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.Ebk.YoutubeActivity"
+            android:name="ebk.ui.youtube.YouTubePlayerActivity"
+            android:screenOrientation="sensor"
+            android:configChanges="screenSize|orientation|keyboardHidden"/>
+        <activity android:name="ebk.ui.book_features.BookFeaturesActivity"/>
+        <activity android:name="ebk.ui.book_features_pay.BookFeaturesPaymentActivity"/>
+        <activity android:name="ebk.ui.bundle_stripe_payment.BundleStripePaymentActivity"/>
+        <activity android:name="ebk.ui.c2b_realestate.sell.SellHouseToAgencyActivity"/>
+        <activity android:name="ebk.ui.select_account_type.SelectAccountTypeActivity"/>
+        <activity android:name="ebk.ui.fill_invoice_address.FillInvoiceAddressActivity"/>
+        <activity android:name="ebk.ui.payment.invoice_address.FillAddressForInvoiceActivity"/>
+        <activity
+            android:name="ebk.ui.vip.send_message.SendMessageToSellerActivity"
+            android:windowSoftInputMode="adjustResize|stateHidden"/>
+        <activity
+            android:name="ebk.ui.contact_form.ContactFormActivity"
+            android:windowSoftInputMode="adjustResize|stateHidden"/>
+        <activity android:name="ebk.ui.post_ad.user_profile.PostAdUserProfileActivity"/>
+        <activity android:name="ebk.ui.post_ad.post_ad_fill_user_profile.PostAdFillUserProfileActivity"/>
+        <activity android:name="ebk.core.notifications.notification_builder_handler.launcher.NotificationIntentLaunchActivity"/>
+        <activity
+            android:name="ebk.ui.webview.WebViewActivity"
+            android:excludeFromRecents="true"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:name="ebk.ui.webview.test.WebViewTestActivity"
+            android:exported="true"
+            android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="ebk.ui.user_profile.public_profile.OldPublicProfileActivity"/>
+        <activity android:name="ebk.ui.user_profile.public_profile.PublicProfileActivity"/>
+        <activity android:name="ebk.ui.fullscreen_maps.FullScreenMapActivity"/>
+        <activity android:name="ebk.ui.preferences.settings.delete_account.DeleteAccountActivity"/>
+        <activity android:name="ebk.ui.preferences.settings.SettingsAndHelpActivity"/>
+        <activity
+            android:name="ebk.ui.preferences.settings.NotificationSettingsActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.NOTIFICATION_PREFERENCES"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="ebk.ui.preferences.settings.QuietTimesSettingsActivity"/>
+        <activity android:name="ebk.ui.ad_free_subscription.subscription.AdFreeSubscriptionActivity"/>
+        <activity android:name="ebk.ui.ad_free_subscription.landing.AdFreeSubscriptionLandingActivity"/>
+        <activity android:name="ebk.ui.search2.suggestions.SearchSuggestionsActivity"/>
+        <activity android:name="ebk.ui.help.gdpr.settings.Gdpr2ConsentDetailsActivity"/>
+        <activity android:name="ebk.ui.help.gdpr.data_declaration_details.Gdpr2ConsentDataDeclarationDetailsActivity"/>
+        <activity android:name="ebk.ui.notification_center.NotificationCenterActivity"/>
+        <activity android:name="ebk.ui.help.customer_support.CustomerSupportActivity"/>
+        <activity android:name="ebk.ui.pnp.pro_package.ProPackageActivity"/>
+        <activity android:name="ebk.ui.pnp.re_package.REPackageActivity"/>
+        <activity android:name="ebk.ui.payment.transaction_overview.TransactionOverviewActivity"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent"
+            android:name="com.google.android.gms.ads.AdActivity"
+            android:exported="false"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden|keyboard"
+            android:enableOnBackInvokedCallback="false"/>
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/ka_gms_version"/>
+        <activity android:name="ebk.ui.adp.ADPActivity"/>
+        <receiver android:name="ebk.core.notifications.MessageActionsReceiver"/>
+        <receiver android:name="ebk.core.notifications.notification_builder_handler.launcher.NotificationIntentLaunchBroadcastReceiver"/>
+        <receiver android:name="ebk.core.notifications.broadcast_handlers.NotificationDismissBroadcastReceiver"/>
+        <meta-data
+            android:name="search-engine"
+            android:resource="@xml/noindex"/>
+        <meta-data
+            android:name="AdjustAppToken"
+            android:value="zqqbe3yqdfzq"/>
+        <meta-data
+            android:name="com.crashlytics.ApiKey"
+            android:value="505ddcbdbea557f1ff1201c7e8f26c1eeb5aed2b"/>
+        <meta-data
+            android:name="firebase_analytics_collection_enabled"
+            android:value="false"/>
+        <service
+            android:name="ebk.core.notifications.MessageReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity
+            android:theme="@style/Theme.Ebk.SplashScreen"
+            android:name="ebk.ui.splash.SplashActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="ebk.ui.auth.authentication.AuthenticationActivity"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="ebk.ui.developer_options.main.DeveloperOptionsMainActivity"/>
+        <activity android:name="ebk.ui.developer_options.backend_settings.DevOptionsBackendActivity"/>
+        <activity android:name="ebk.ui.developer_options.ab_tests.DevOptionsABTestsActivity"/>
+        <activity android:name="ebk.ui.developer_options.remote_configs.DevOptionsRemoteConfigsActivity"/>
+        <activity android:name="ebk.ui.developer_options.datastore.DevOptionsDataStoreActivity"/>
+        <activity android:name="ebk.ui.developer_options.tweaks.DevOptionsTweaksActivity"/>
+        <activity android:name="ebk.ui.developer_options.shortcuts.DevOptionsShortcutsActivity"/>
+        <activity android:name="ebk.ui.developer_options.shortcuts.kyc.DevOptionsShortcutsKycActivity"/>
+        <activity android:name="ebk.ui.developer_options.shortcuts.payment.DevOptionsShortcutsPaymentActivity"/>
+        <activity android:name="ebk.ui.developer_options.shortcuts.payment_messages.DevOptionsShortcutsPaymentMessagesActivity"/>
+        <activity android:name="ebk.ui.developer_options.shortcuts.payment_hub.DevOptionsShortcutsPaymentHubActivity"/>
+        <activity android:name="ebk.ui.developer_options.shortcuts.post_ad.DevOptionsShortcutsPostAdActivity"/>
+        <activity android:name="ebk.ui.developer_options.shortcuts.status_page.DeveloperOptionsShortcutsStatusActivity"/>
+        <activity android:name="ebk.ui.developer_options.shortcuts.dialogs.DevOptionsShortcutsDialogsActivity"/>
+        <activity android:name="ebk.ui.developer_options.tracking.DevOptionsTrackingActivity"/>
+        <activity android:name="ebk.ui.developer_options.tracking.easy_analytics.EasyAnalyticsActivity"/>
+        <activity android:name="ebk.ui.developer_options.tracking.easy_analytics.EasyAnalyticsDetailActivity"/>
+        <activity android:name="ebk.ui.developer_options.advertising_options.DevOptionsAdvertisingActivity"/>
+        <activity android:name="ebk.ui.developer_options.gdpr.DevOptionsGDPRActivity"/>
+        <activity android:name="ebk.ui.developer_options.shared_prefs.DevOptionsSharedPrefsActivity"/>
+        <activity android:name="ebk.ui.developer_options.kameleoon.DevOptionsKameleoonActivity"/>
+        <activity android:name="ebk.ui.developer_options.shortcuts.promotion.DevOptionsShortcutsPromotionActivity"/>
+        <activity android:name="ebk.ui.developer_options.configs.DevOptionsConfigsActivity"/>
+        <activity
+            android:name="ebk.ui.payment.payment_features.web_paypal.WebPayPalActivity"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation|keyboard|locale"/>
+        <activity
+            android:name="ebk.ui.payment.offer.MakeOfferActivity"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="ebk.ui.payment.payment_overview.PaymentCheckoutActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="adyencheckout"
+                    android:host="com.ebay.kleinanzeigen"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="ebayk"
+                    android:host="www.kleinanzeigen.de"
+                    android:path="/checkout/complete"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/AdyenCheckout"
+            android:name="com.adyen.threeds2.internal.ui.activity.ChallengeActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="stateHidden">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.kleinanzeigen.de"
+                    android:pathPrefix="/adyen3ds2"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="adyen3ds2"
+                    android:host="com.ebay.kleinanzeigen"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="ebk.ui.payment.kyc.KYCActivity"/>
+        <activity android:name="ebk.ui.payment.status.StatusActivity"/>
+        <activity android:name="ebk.ui.payment.status2.StatusDisplayActivity"/>
+        <activity android:name="ebk.ui.payment.intro.PaymentIntroActivity"/>
+        <activity android:name="ebk.ui.payment.bank_transfer_details.BankTransferDetailsActivity"/>
+        <activity
+            android:name="ebk.ui.payment.kyc.KYCWebPhoneVerificationActivity"
+            android:excludeFromRecents="true"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="stateHidden"/>
+        <activity
+            android:name="ebk.ui.flag.FlagActivity"
+            android:windowSoftInputMode="adjustResize|stateAlwaysHidden"/>
+        <activity android:name="ebk.ui.flag.done.FlagDoneActivity"/>
+        <activity android:name="ebk.ui.flag.info.FlagInfoActivity"/>
+        <activity android:name="ebk.ui.common.image_gallery.fragments.ImageGalleryActivity"/>
+        <activity
+            android:name="ebk.ui.payment.dispute.cancel_reasons.DisputeCancelReasonsActivity"
+            android:windowSoftInputMode="adjustResize|stateAlwaysHidden"/>
+        <activity
+            android:name="ebk.ui.payment.dispute.cancel_reason_detail.DisputeCancelReasonDetailActivity"
+            android:windowSoftInputMode="adjustResize|stateAlwaysHidden"/>
+        <activity
+            android:name="ebk.ui.payment.dispute.timeline.DisputeCenterTimelineActivity"
+            android:windowSoftInputMode="adjustResize|stateAlwaysHidden"/>
+        <activity
+            android:name="ebk.ui.payment.dispute.timeline.contact_customer_service.ContactCustomerServiceActivity"
+            android:windowSoftInputMode="adjustResize|stateAlwaysHidden"/>
+        <activity
+            android:name="ebk.ui.payment.dispute.timeline.item_send.ReturnItemSendActivity"
+            android:windowSoftInputMode="adjustResize|stateAlwaysHidden"/>
+        <activity
+            android:name="ebk.ui.verification.SmsVerificationActivity"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="ebk.ui.payment.address_picker.add_address.PaymentAddAddressActivity"/>
+        <activity android:name="ebk.ui.payment.pudo.PudoPickerActivity"/>
+        <activity android:name="ebk.ui.buy_now.education.BuyNowEducationActivity"/>
+        <activity android:name="ebk.ui.article_page.ArticlePageActivity"/>
+        <activity
+            android:name="com.surveymonkey.surveymonkeyandroidsdk.SMFeedbackActivity"
+            android:exported="false"
+            android:screenOrientation="locked"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="ebk.ui.location2.select_location.SelectLocationActivity"/>
+        <activity android:name="ebk.ui.post_ad.category_alerts.CategoryAlertActivity"/>
+        <activity
+            android:name="ebk.ui.payment.buy_now.BuyNowConfirmationActivity"
+            android:windowSoftInputMode="adjustResize|stateAlwaysHidden"/>
+        <activity
+            android:name="ebk.ui.payment.offer_flow_info.OfferFlowSellerInfoActivity"
+            android:windowSoftInputMode="adjustResize|stateAlwaysHidden"/>
+        <activity android:name="ebk.ui.my_ads.extension_fee.ExtensionFeeActivity"/>
+        <activity android:name="ebk.ui.common.pick_document.PickDocumentActivity"/>
+        <activity android:name="ebk.ui.common.custom_tab.CustomTabActivity"/>
+        <activity android:name="ebk.ui.shopping_cart.ShoppingCartActivity"/>
+        <activity
+            android:theme="@style/TransparentActivity"
+            android:name="ebk.util.payment.google_pay.activity.GooglePayLauncherActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:noHistory="true"/>
+        <activity android:name="ebk.ui.payment.dispute.create_dispute.CreateDisputeActivity"/>
+        <activity android:name="ebk.ui.vip.construction_unit_list.ConstructionUnitListActivity"/>
+        <activity android:name="ebk.ui.followers.FollowersActivity"/>
+        <activity android:name="ebk.ui.ad_comparison.AdComparisonActivity"/>
+        <activity android:name="ebk.ui.similar_ads.SimilarAdsActivity"/>
+        <activity android:name="ebk.ui.watchlist.WatchlistActivity"/>
+        <activity android:name="ebk.ui.preferences.settings.settings_and_help.returns_warranty.returns.ReturnsSettingsActivity"/>
+        <activity
+            android:name="ebk.ui.msgbox.messages.MessagesActivity"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="ebk.ui.payment.dispute.dispute_resolution_center.DisputeResolutionCenterActivity"/>
+        <activity android:name="ebk.ui.user_targeting.UserTargetingActivity"/>
+        <activity android:name="ebk.ui.product_safety.ProductSafetyActivity"/>
+        <activity android:name="ebk.ui.product_safety.search_manufacturer.SearchManufacturerActivity"/>
+        <activity android:name="ebk.ui.product_safety.warnings.ProductWarningsActivity"/>
+        <property
+            android:name="android.adservices.AD_SERVICES_CONFIG"
+            android:resource="@xml/ad_services_config"/>
+        <activity
+            android:theme="@style/ImagepickerKaImagePickerTheme"
+            android:name="de.kleinanzeigen.imagepicker.capture.CaptureActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/ImagepickerKaImagePickerTheme"
+            android:name="de.kleinanzeigen.imagepicker.editor.EditorActivity"/>
+        <activity
+            android:theme="@style/ImagepickerKaImagePickerTheme"
+            android:name="com.yalantis.ucrop.UCropActivity"/>
+        <activity android:name="ebk.design.examples.KdsLegacyExampleActivity"/>
+        <activity
+            android:name="ebk.design.examples.KdsComposeExampleActivity"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="ebk.design.examples.xml.ButtonsActivity"/>
+        <activity android:name="ebk.design.examples.xml.TypographyActivity"/>
+        <activity android:name="ebk.design.examples.xml.SpacingActivity"/>
+        <activity android:name="ebk.design.examples.xml.BorderRadiusActivity"/>
+        <activity android:name="ebk.design.examples.xml.FilterChipsActivity"/>
+        <activity android:name="ebk.design.examples.xml.BadgesActivity"/>
+        <activity android:name="ebk.design.examples.xml.FormsControls1Activity"/>
+        <activity android:name="ebk.design.examples.xml.FormsControls2Activity"/>
+        <activity android:name="ebk.design.examples.xml.SheetsActivity"/>
+        <activity
+            android:name="ebk.design.examples.xml.RichEditActivity"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="ebk.design.examples.xml.RichEditPreviewActivity"/>
+        <activity android:name="ebk.design.examples.xml.TabLayoutActivity"/>
+        <activity android:name="ebk.design.examples.xml.OtherActivity"/>
+        <meta-data
+            android:name="uid2_environment_euid"
+            android:value="true"/>
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:exported="false"
+            android:authorities="com.ebay.kleinanzeigen.androidx-startup">
+            <meta-data
+                android:name="com.google.maps.android.compose.utils.attribution.AttributionIdInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="com.google.maps.android.ktx.utils.attribution.AttributionIdInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.work.WorkManagerInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="com.confiant.android.sdk.ConfiantInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="okhttp3.internal.platform.PlatformInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                android:value="androidx.startup"/>
+        </provider>
+        <activity
+            android:name="com.mikepenz.aboutlibraries.ui.LibsActivity"
+            android:exported="false"/>
+        <activity
+            android:name="com.braze.ui.BrazeWebViewActivity"
+            android:exported="false"/>
+        <activity
+            android:name="com.braze.ui.activities.ContentCardsActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/Braze.PushTrampoline.Transparent"
+            android:name="com.braze.push.NotificationTrampolineActivity"
+            android:exported="false"
+            android:taskAffinity=".NotificationTrampolineActivity"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:autoRemoveFromRecents="true"/>
+        <receiver
+            android:name="com.braze.push.BrazePushReceiver"
+            android:exported="false"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.auth0.android.provider.AuthenticationActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation|keyboardHidden|keyboard"/>
+        <activity
+            android:name="com.auth0.android.provider.RedirectActivity"
+            android:exported="true">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="https"
+                    android:host="@string/com_auth0_domain"
+                    android:pathPrefix="/android/com.ebay.kleinanzeigen/callback"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/gmts_TestSuiteTheme.NoActionBar"
+            android:label="Mediation Test Suite"
+            android:name="com.google.android.ads.mediationtestsuite.activities.HomeActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/gmts_AppSecondaryTheme"
+            android:name="com.google.android.ads.mediationtestsuite.activities.NetworkDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity
+            android:theme="@style/gmts_AppSecondaryTheme.NoActionBar"
+            android:label="@string/gmts_ad_unit_details_title"
+            android:name="com.google.android.ads.mediationtestsuite.activities.ConfigurationItemDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/gmts_AppSecondaryTheme.NoActionBar"
+            android:name="com.google.android.ads.mediationtestsuite.activities.ConfigurationItemsSearchActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <provider
+            android:name="com.google.android.gms.ads.MobileAdsInitProvider"
+            android:exported="false"
+            android:authorities="com.ebay.kleinanzeigen.mobileadsinitprovider"
+            android:initOrder="100"/>
+        <service
+            android:name="com.google.android.gms.ads.AdService"
+            android:enabled="true"
+            android:exported="false"/>
+        <activity
+            android:name="com.google.android.gms.ads.OutOfContextTestingActivity"
+            android:exported="false"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden|keyboard"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.ads.NotificationHandlerActivity"
+            android:exported="false"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"/>
+        <meta-data
+            android:name="com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING"
+            android:value="true"/>
+        <meta-data
+            android:name="com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION"
+            android:value="true"/>
+        <service
+            android:name="androidx.camera.core.impl.MetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+        </service>
+        <service
+            android:name="com.google.firebase.components.ComponentDiscoveryService"
+            android:exported="false"
+            android:directBootAware="true">
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.storage.StorageRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <service
+            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+            android:enabled="true"
+            android:exported="false">
+            <meta-data
+                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl"/>
+        </service>
+        <activity
+            android:theme="@style/Theme.Hidden"
+            android:name="androidx.credentials.playservices.HiddenActivity"
+            android:enabled="true"
+            android:exported="false"
+            android:configChanges="screenSize|screenLayout|orientation|keyboardHidden"
+            android:fitsSystemWindows="true"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"/>
+        <service
+            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+            android:exported="true"
+            android:visibleToInstantApps="true"/>
+        <receiver
+            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+            android:permission="com.google.android.c2dm.permission.SEND"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+                android:value="true"/>
+        </receiver>
+        <service
+            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+            android:exported="false"
+            android:directBootAware="true">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="org.prebid.mobile.rendering.views.browser.AdBrowserActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustPan|stateHidden"/>
+        <receiver
+            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+            android:enabled="true"
+            android:exported="false"/>
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementService"
+            android:enabled="true"
+            android:exported="false"/>
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:enabled="true"
+            android:exported="false"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+            android:exported="false"/>
+        <service
+            android:name="com.google.firebase.sessions.SessionLifecycleService"
+            android:enabled="false"
+            android:exported="false"/>
+        <provider
+            android:name="com.google.firebase.provider.FirebaseInitProvider"
+            android:exported="false"
+            android:authorities="com.ebay.kleinanzeigen.firebaseinitprovider"
+            android:initOrder="100"
+            android:directBootAware="true"/>
+        <service
+            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:enabled="@bool/enable_system_job_service_default"
+            android:exported="true"
+            android:directBootAware="false"/>
+        <service
+            android:name="androidx.work.impl.foreground.SystemForegroundService"
+            android:enabled="@bool/enable_system_foreground_service_default"
+            android:exported="false"
+            android:directBootAware="false"/>
+        <receiver
+            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+            android:enabled="true"
+            android:exported="false"
+            android:directBootAware="false"/>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.microsoft.clarity.jobs.UploadSessionJob"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+        <activity
+            android:name="androidx.compose.ui.tooling.PreviewActivity"
+            android:exported="true"/>
+        <receiver
+            android:name="com.braze.BrazeFlushPushDeliveryReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.braze.FLUSH_EVENTS"/>
+            </intent-filter>
+        </receiver>
+        <uses-library
+            android:name="android.ext.adservices"
+            android:required="false"/>
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false"/>
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false"/>
+        <service
+            android:name="androidx.room.MultiInstanceInvalidationService"
+            android:exported="false"
+            android:directBootAware="true"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.facebook.ads.AudienceNetworkActivity"
+            android:exported="false"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation|keyboardHidden"/>
+        <provider
+            android:name="com.facebook.ads.AudienceNetworkContentProvider"
+            android:exported="false"
+            android:authorities="com.ebay.kleinanzeigen.AudienceNetworkContentProvider"/>
+        <service
+            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+            android:exported="false">
+            <meta-data
+                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                android:value="cct"/>
+        </service>
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+        <receiver
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/DialogActivity"
+            android:name="com.cyberfend.cyfsecurity.CCADialogActivity"
+            android:excludeFromRecents="true"/>
+        <service
+            android:name="com.cyberfend.cyfsecurity.CYFWebViewService"
+            android:exported="false"
+            android:process=":com.akamai.webview.process"/>
+        <receiver
+            android:name="com.cyberfend.cyfsecurity.CYFWebViewBroadCastReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.akamai.webview.data"/>
+            </intent-filter>
+        </receiver>
+        <provider
+            android:name="com.cyberfend.cyfsecurity.CYFWebViewInitProvider"
+            android:exported="false"
+            android:process=":com.akamai.webview.process"
+            android:authorities="com.ebay.kleinanzeigen.akamai.webviewinit"/>
+        <provider
+            android:name="com.cyberfend.cyfsecurity.SoLibraryInitProvider"
+            android:exported="false"
+            android:authorities="com.ebay.kleinanzeigen.sdkinitprovider"/>
+        <provider
+            android:name="com.adjust.sdk.SystemLifecycleContentProvider"
+            android:exported="false"
+            android:authorities="com.ebay.kleinanzeigen.adjust-lifecycle-provider"/>
+        <activity
+            android:theme="@style/Theme.PlayCore.Transparent"
+            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+            android:exported="false"
+            android:stateNotNeeded="true"/>
+        <activity
+            android:theme="@style/NoWindow"
+            android:name="com.amazon.aps.ads.activity.ApsInterstitialActivity"
+            android:exported="true"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.amazon.device.ads.DTBInterstitialActivity"
+            android:exported="true"
+            android:configChanges="screenSize|orientation"/>
+        <meta-data
+            android:name="com.android.vending.splits.required"
+            android:value="true"/>
+        <meta-data
+            android:name="com.android.stamp.source"
+            android:value="https://play.google.com/store"/>
+        <meta-data
+            android:name="com.android.stamp.type"
+            android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data
+            android:name="com.android.vending.splits"
+            android:resource="@xml/splits0"/>
+        <meta-data
+            android:name="com.android.vending.derived.apk.id"
+            android:value="4"/>
+    </application>
+</manifest>

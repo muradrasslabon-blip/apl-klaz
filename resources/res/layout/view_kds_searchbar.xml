@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:background="@drawable/vs_input_layout_background_round"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/searchbar_height">
+    <TextView
+        android:textColorHint="@color/kds_stateful_on_surface_subdued"
+        android:ellipsize="end"
+        android:gravity="center_vertical"
+        android:id="@+id/search_bar_text"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:paddingLeft="@dimen/spacing_1x"
+        android:paddingRight="@dimen/spacing_1x"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:lines="1"
+        android:drawablePadding="@dimen/spacing_1x"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/spacing_0_25x"
+        android:paddingHorizontal="@dimen/spacing_1x"
+        app:drawableStartCompat="@drawable/ic_16_line_search"
+        app:drawableTint="@color/kds_stateful_on_surface_subdued"
+        style="@style/Text.Body"/>
+    <ImageView
+        android:id="@+id/search_bar_clear_icon"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:padding="@dimen/spacing_1x"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginEnd="@dimen/spacing_0_25x"
+        app:srcCompat="@drawable/ic_16_filled_dismiss"
+        app:tint="@color/kds_stateful_on_surface_subdued"/>
+    <ImageView
+        android:id="@+id/search_bar_location_button"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        app:srcCompat="@drawable/ic_searchbar_location_pin"/>
+</LinearLayout>

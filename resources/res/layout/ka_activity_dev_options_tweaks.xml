@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include layout="@layout/ka_include_toolbar"/>
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/CardStyle.ListItem">
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/spacing_1x"
+                    android:layout_marginTop="@dimen/spacing_1x"
+                    android:layout_marginRight="@dimen/spacing_1x"
+                    android:text="@string/ka_dev_options_force_smile_headline"
+                    style="@style/Text.Title.4"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_btn_force_smile_measurement"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_force_smile"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_btn_force_smile_measurement_on_my_ads"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_force_smile_on_myads"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_btn_force_smile_measurement_on_srp"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_force_smile_on_srp"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_btn_force_show_sold_celebration"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_force_sold_celebration"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_btn_reset_push_opt_in"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_reset_push_opt_in_sheet_banner"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_btn_reset_smile_measurement_for_srp_redesign"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_reset_smile_measurement_srp_redesign"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/ka_tablet_aware_margins"
+    android:layout_marginRight="@dimen/ka_tablet_aware_margins"
+    app:behavior_hideable="false"
+    app:behavior_peekHeight="0dp"
+    app:layout_behavior="android.support.design.widget.BottomSheetBehavior">
+    <TextView
+        android:paddingLeft="@dimen/spacing_2x"
+        android:paddingTop="@dimen/spacing_2x"
+        android:paddingRight="@dimen/spacing_2x"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/ka_my_ads_sort_by"
+        style="@style/Text.Body.Large.Strong"/>
+    <View
+        android:background="@color/kds_sema_color_utility_subdued"
+        android:layout_marginTop="@dimen/spacing_2x"
+        style="@style/LayoutSeparatorHorizontal"/>
+    <RadioGroup
+        android:id="@+id/sort_type_radio_group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:divider="@color/kds_sema_color_utility_subdued"
+        android:showDividers="middle"/>
+</LinearLayout>

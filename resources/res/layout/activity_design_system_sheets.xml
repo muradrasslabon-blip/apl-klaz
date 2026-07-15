@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include
+        android:id="@+id/appbar"
+        layout="@layout/include_kds_appbar"/>
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_1x"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <CheckBox
+                android:id="@+id/activity_sheets_handle_enabled_check"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="Handle enabled?"/>
+            <CheckBox
+                android:id="@+id/checkbox_title_divider_enabled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="Show divider under title?"/>
+            <ebk.design.android.custom_views.form_controls.FormInputSingleLine
+                android:id="@+id/activity_sheets_title_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_1x"
+                android:hint="Title"/>
+            <ebk.design.android.custom_views.form_controls.FormInputSingleLine
+                android:id="@+id/activity_sheets_action_left_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_1x"
+                android:hint="Action left text"/>
+            <ebk.design.android.custom_views.form_controls.FormInputSingleLine
+                android:id="@+id/activity_sheets_action_right_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_1x"
+                android:hint="Action right text"/>
+            <ebk.design.android.custom_views.form_controls.FormInputSingleLine
+                android:id="@+id/activity_sheets_item_count_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_1x"
+                android:hint="Number of items"/>
+            <ebk.design.android.custom_views.form_controls.FormDropdown
+                android:id="@+id/activity_sheets_first_button_style_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_1x"
+                android:hint="First button style"/>
+            <ebk.design.android.custom_views.form_controls.FormDropdown
+                android:id="@+id/activity_sheets_second_button_style_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_1x"
+                android:hint="Second button style"/>
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/activity_sheets_open_bottom_sheet_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_2x"
+                android:text="Open bottom sheet (Setup programmatically)"
+                style="@style/Button.Primary"/>
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/activity_sheets_open_pager_bottom_sheet_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_1x"
+                android:text="Open pager bottom sheet (Setup via XML)"
+                style="@style/Button.Secondary"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

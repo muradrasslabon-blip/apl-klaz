@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ebk.design.android.bottom_sheet.BottomSheetContentLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/reject_buy_now_bottom_sheet_content_layout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:actionLeftText="@string/ka_buy_now_payment_confirmation_reject_bottom_sheet_close"
+    app:titleText="@string/ka_buy_now_payment_confirmation_reject_bottom_sheet_title">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <ebk.design.android.custom_views.ParagraphTextView
+            android:id="@+id/text_view_buy_now_reject_bottom_sheet_description_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/ka_buy_now_payment_confirmation_reject_bottom_sheet_description"
+            app:layout_constraintTop_toTopOf="parent"
+            style="@style/Text.Body.Regular"/>
+        <ebk.design.android.custom_views.LoadingMaterialButton
+            android:id="@+id/button_buy_now_reject_bottom_sheet_reject"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_2x"
+            app:buttonStyle="@style/Button.Critical"
+            app:buttonText="@string/ka_buy_now_payment_confirmation_reject_bottom_sheet_reject_buy_now"
+            app:layout_constraintTop_toBottomOf="@+id/text_view_buy_now_reject_bottom_sheet_description_text"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ebk.design.android.bottom_sheet.BottomSheetContentLayout>

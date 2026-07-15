@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="48dp"
+    android:width="49dp"
+    android:viewportWidth="49"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="@color/kds_sema_color_utility_subdued"
+        android:pathData="M0.664 24a24 24 0 1 1 48 0 24 24 0 1 1-48 0"
+        android:fillAlpha="0.2"/>
+    <path
+        android:fillColor="@color/kds_sema_color_surface"
+        android:pathData="M5.164 24a19.5 19.5 0 1 1 39 0 19.5 19.5 0 1 1-39 0"
+        android:strokeColor="@color/kds_sema_color_utility_subdued"
+        android:strokeWidth="1"/>
+    <path
+        android:fillColor="@color/kds_sema_color_secondary"
+        android:pathData="M24.96 32.751c1.208-1.058 5.704-5.42 5.704-11.751 0-3.314-2.686-6-6-6s-6 2.686-6 6c0 6.33 4.496 10.693 5.704 11.751 0.173 0.151 0.42 0.151 0.592 0zM24.664 24c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3z"
+        android:fillType="evenOdd"/>
+</vector>

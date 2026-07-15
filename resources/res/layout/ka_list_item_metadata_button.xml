@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="?attr/selectableItemBackground"
+    android:paddingLeft="@dimen/spacing_1_5x"
+    android:paddingTop="@dimen/spacing_1_5x"
+    android:paddingRight="@dimen/spacing_1x"
+    android:paddingBottom="@dimen/spacing_1_5x"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/ka_min_field_height"
+    android:layout_centerVertical="true">
+    <TextView
+        android:textColor="@color/kds_sema_color_interactive"
+        android:ellipsize="end"
+        android:id="@+id/text2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:layout_toLeftOf="@+id/fragment_refine_search_button"
+        android:layout_alignParentLeft="true"
+        android:layout_centerVertical="true"
+        style="@style/Text.Body.Large"/>
+    <ImageView
+        android:id="@+id/fragment_refine_search_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        app:srcCompat="@drawable/ic_24_line_arrow_right"
+        app:tint="@color/kds_sema_color_on_surface_nonessential"/>
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.chip.Chip xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tagbar_chip"
+    android:layout_marginLeft="@dimen/spacing_0_5x"
+    android:layout_marginRight="@dimen/spacing_0_5x"
+    android:layout_marginHorizontal="@dimen/spacing_0_5x"
+    style="@style/FilterChip.Selected"/>

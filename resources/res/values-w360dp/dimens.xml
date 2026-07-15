@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="ka_my_ads_tile_button_padding">@dimen/spacing_1x</dimen>
+    <dimen name="ka_my_ads_tile_tertiary_button_min_width">112dp</dimen>
+</resources>

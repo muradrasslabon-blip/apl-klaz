@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="140dp"
+    android:width="140dp"
+    android:viewportWidth="140"
+    android:viewportHeight="140">
+    <path
+        android:fillColor="#ffffedd0"
+        android:pathData="M30.7 120l-0.27-53.73 39.72-28.66 39.47 28.66-0.03 53.7L30.71 120Z"/>
+    <path
+        android:fillColor="#ff9d6164"
+        android:pathData="M98.68 119.97h-25.3V77.01h25.3v42.96Z"/>
+    <path
+        android:fillColor="#ff9d6164"
+        android:pathData="M102.36 27.43H84.39V20h17.97v7.43Z"/>
+    <path
+        android:fillColor="#ff8ccc35"
+        android:pathData="M30.7 120h-7.3c-0.84 0-1.66-0.28-2.31-0.8-1.35-1.06-3.2-3.15-2.19-6.15 0.73-2.17 2.76-3.7 5.04-3.61 0.1 0 0.19 0 0.28 0.02 0 0-2.5-7.06 6.4-7.1L30.7 120Z"/>
+    <path
+        android:fillColor="#ff8ccc35"
+        android:pathData="M109.6 119.97h7.3c0.84 0 1.66-0.28 2.31-0.8 1.35-1.06 3.2-3.15 2.19-6.16-0.73-2.17-2.76-3.69-5.04-3.6l-0.28 0.01s2.42-7.04-6.48-7.09v17.64Z"/>
+    <path
+        android:fillColor="#ffffedd0"
+        android:pathData="M100.64 27.43H86.1v11.54l14.53 10.5V27.43Z"/>
+    <path
+        android:fillColor="#ff9d6164"
+        android:pathData="M100.64 49.47L86.1 38.97 70.15 27.24 23.78 61.05l6.65 5.22 39.72-28.66 15.96 11.64 13.36 9.67 10.15 7.35 7.03-5.22-16.02-11.58Z"/>
+    <path
+        android:fillColor="#fffedba8"
+        android:pathData="M64.67 102.06h-25v-25h25v25Z"/>
+    <path
+        android:fillColor="#ff9ec3f3"
+        android:pathData="M50.53 87.83h-7.2V80.7h7.2v7.13Z"/>
+    <path
+        android:fillColor="#ff9ec3f3"
+        android:pathData="M61.18 87.83h-7.2V80.7h7.2v7.13Z"/>
+    <path
+        android:fillColor="#ff9ec3f3"
+        android:pathData="M50.52 98.54h-7.2V91.4h7.2v7.13Z"/>
+    <path
+        android:fillColor="#ff9ec3f3"
+        android:pathData="M61.18 98.54h-7.2V91.4h7.2v7.13Z"/>
+    <path
+        android:fillColor="#ffffffff"
+        android:pathData="M82.44 96.8c0 0.96-0.77 1.73-1.73 1.73-0.95 0-1.73-0.77-1.73-1.73 0-0.95 0.78-1.73 1.73-1.73 0.96 0 1.73 0.78 1.73 1.73Z"/>
+</vector>

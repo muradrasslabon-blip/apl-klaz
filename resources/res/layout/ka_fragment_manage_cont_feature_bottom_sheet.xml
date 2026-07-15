@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ebk.design.android.bottom_sheet.BottomSheetContentLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/manage_cont_features_sheet_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:actionRightText="@string/ka_nav_drawer_close"
+    app:titleText="@string/ka_manage_ads_menu_cont_top_ads">
+    <androidx.fragment.app.FragmentContainerView
+        android:name="ebk.ui.cont_features.ManageContFeatureFragment"
+        android:id="@+id/manage_cont_top_features_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</ebk.design.android.bottom_sheet.BottomSheetContentLayout>

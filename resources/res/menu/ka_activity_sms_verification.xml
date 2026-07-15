@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_sms_verification_hilfe"
+        android:title="@string/ka_sms_verification_toolbar_menu_help"
+        app:showAsAction="always"/>
+</menu>

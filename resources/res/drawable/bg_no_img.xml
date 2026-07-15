@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:height="@dimen/srp_ad_image_height"
+        android:width="@dimen/srp_ad_image_width">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/kds_sema_color_surface_subdued"/>
+        </shape>
+    </item>
+    <item
+        android:gravity="center"
+        android:drawable="@drawable/ic_40_line_image_placeholder"/>
+</layer-list>

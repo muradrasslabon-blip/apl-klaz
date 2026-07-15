@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:gravity="center_vertical"
+        android:height="8dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/kds_sema_color_background_subdued"/>
+        </shape>
+    </item>
+    <item
+        android:gravity="top"
+        android:height="1dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/kds_sema_color_utility_nonessential"/>
+        </shape>
+    </item>
+    <item
+        android:gravity="bottom"
+        android:height="1dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/kds_sema_color_utility_nonessential"/>
+        </shape>
+    </item>
+</layer-list>

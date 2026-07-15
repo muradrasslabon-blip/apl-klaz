@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include layout="@layout/ka_include_toolbar"/>
+    <androidx.fragment.app.FragmentContainerView
+        android:name="ebk.ui.preferences.settings.settings_and_help.notifications.NotificationsFragment"
+        android:id="@+id/notification_settings_fragment_container"
+        android:background="@color/kds_sema_color_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="@dimen/ka_tablet_aware_margins"
+        android:layout_marginEnd="@dimen/ka_tablet_aware_margins"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

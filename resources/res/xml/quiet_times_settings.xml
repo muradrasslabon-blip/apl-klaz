@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:persistent="false"
+    android:title="@string/ka_settings_quiet_times">
+    <SwitchPreferenceCompat
+        android:title="@string/ka_settings_quiet_times"
+        android:key="@string/ka_notif_settings_quiet_times_enabled"
+        android:summary="@string/ka_settings_enabled"
+        android:defaultValue="true"/>
+    <ebk.ui.preferences.settings.TimePreference
+        android:title="@string/ka_settings_start_time"
+        android:key="@string/ka_notif_settings_quiet_time_start"
+        android:dependency="@string/ka_notif_settings_quiet_times_enabled"
+        android:defaultValue="75600010"/>
+    <ebk.ui.preferences.settings.TimePreference
+        android:title="@string/ka_settings_end_time"
+        android:key="@string/ka_notif_settings_quiet_time_finish"
+        android:dependency="@string/ka_notif_settings_quiet_times_enabled"
+        android:defaultValue="25200010"/>
+</PreferenceScreen>

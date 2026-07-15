@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/gdpr_consent_accept"
+        android:padding="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/ka_gdpr_banner_button_accept_default"
+        app:autoSizeMaxTextSize="@dimen/text_size_body_regular"
+        style="@style/Button.Primary"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/gdpr_consent_settings"
+        android:padding="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="@string/ka_gdpr_banner_button_settings_v2"
+        app:autoSizeMaxTextSize="@dimen/text_size_body_regular"
+        style="@style/Button.Secondary"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/gdpr_consent_reject"
+        android:padding="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="@string/ka_gdpr_banner_button_reject"
+        app:autoSizeMaxTextSize="@dimen/text_size_body_regular"
+        style="@style/Button.Ghost"/>
+</LinearLayout>

@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Fast forward %d second</item>
+        <item quantity="other">Fast forward %d seconds</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Rewind %d second</item>
+        <item quantity="other">Rewind %d seconds</item>
+    </plurals>
+    <plurals name="ka_a11y_app_rating_star_content_description">
+        <item quantity="one">Mit %1$d von %2$d Stern bewerten</item>
+        <item quantity="other">Mit %1$d von %2$d Sternen bewerten</item>
+    </plurals>
+    <plurals name="ka_a11y_state_unread_with_count">
+        <item quantity="one">Ungelesen (1 Nachricht)</item>
+        <item quantity="other">Ungelesen (%1$d Nachrichten)</item>
+    </plurals>
+    <plurals name="ka_accessibility_photo_count">
+        <item quantity="one">%1$d Foto</item>
+        <item quantity="other">%1$d Fotos</item>
+    </plurals>
+    <plurals name="ka_accessibility_selection_mode_description">
+        <item quantity="one">Auswahlmodus aktiv. %1$d von %2$d Unterhaltung ausgewählt</item>
+        <item quantity="other">Auswahlmodus aktiv. %1$d von %2$d Unterhaltungen ausgewählt</item>
+    </plurals>
+    <plurals name="ka_accessibility_showing_conversations">
+        <item quantity="one">Es wird %1$d Unterhaltung angezeigt</item>
+        <item quantity="other">Es werden %1$d Unterhaltungen angezeigt</item>
+    </plurals>
+    <plurals name="ka_accessibility_unread_messages_count">
+        <item quantity="one">%2$d neue Nachricht von %1$s</item>
+        <item quantity="other">%2$d neue Nachrichten von %1$s</item>
+    </plurals>
+    <plurals name="ka_ad_comparison_toolbar_title">
+        <item quantity="one">%1$d Anzeige vergleichen</item>
+        <item quantity="other">%1$d Anzeigen vergleichen</item>
+    </plurals>
+    <plurals name="ka_dispute_center_timeline_evidence_image_content_description">
+        <item quantity="one">Beweisfoto %1$d von %2$d</item>
+        <item quantity="other">Beweisfoto %1$d von %2$d</item>
+    </plurals>
+    <plurals name="ka_follow_user_notification_title">
+        <item quantity="one">Neue Anzeige</item>
+        <item quantity="other">Neue Anzeigen</item>
+    </plurals>
+    <plurals name="ka_followed_user_online_ad_count">
+        <item quantity="one">%1$s Anzeige online</item>
+        <item quantity="other">%1$s Anzeigen online</item>
+    </plurals>
+    <plurals name="ka_gbl_ad_days_remaining">
+        <item quantity="one">Noch %1$s Tag</item>
+        <item quantity="other">Noch %1$s Tage</item>
+    </plurals>
+    <plurals name="ka_gbl_day">
+        <item quantity="one">Tag</item>
+        <item quantity="other">Tage</item>
+    </plurals>
+    <plurals name="ka_gbl_days">
+        <item quantity="one">%d Tag</item>
+        <item quantity="other">%d Tage</item>
+    </plurals>
+    <plurals name="ka_gbl_days_ago">
+        <item quantity="one">Vor einem Tag</item>
+        <item quantity="other">Vor %1$s Tagen</item>
+    </plurals>
+    <plurals name="ka_gbl_hour">
+        <item quantity="one">Stunde</item>
+        <item quantity="other">Stunden</item>
+    </plurals>
+    <plurals name="ka_gbl_hours">
+        <item quantity="one">%1$s Stunde</item>
+        <item quantity="other">%1$s Stunden</item>
+    </plurals>
+    <plurals name="ka_gbl_hours_ago">
+        <item quantity="one">Vor einer Stunde</item>
+        <item quantity="other">Vor %1$s Stunden</item>
+    </plurals>
+    <plurals name="ka_gbl_minute">
+        <item quantity="one">Minute</item>
+        <item quantity="other">Minuten</item>
+    </plurals>
+    <plurals name="ka_gbl_minutes">
+        <item quantity="one">%d Minute</item>
+        <item quantity="other">%d Minuten</item>
+    </plurals>
+    <plurals name="ka_gbl_minutes_ago">
+        <item quantity="one">Vor einer Minute</item>
+        <item quantity="other">Vor %1$s Minuten</item>
+    </plurals>
+    <plurals name="ka_gbl_months">
+        <item quantity="one">%d Monat</item>
+        <item quantity="other">%d Monate</item>
+    </plurals>
+    <plurals name="ka_gbl_months_ago">
+        <item quantity="one">Vor einem Monat</item>
+        <item quantity="other">Vor %1$s Monaten</item>
+    </plurals>
+    <plurals name="ka_gbl_seconds">
+        <item quantity="one">%d Sekunde</item>
+        <item quantity="other">%d Sekunden</item>
+    </plurals>
+    <plurals name="ka_gbl_seconds_ago">
+        <item quantity="one">Vor einer Sekunde</item>
+        <item quantity="other">Vor %d Sekunden</item>
+    </plurals>
+    <plurals name="ka_gbl_weeks_ago">
+        <item quantity="one">Vor einer Woche</item>
+        <item quantity="other">Vor %1$s Wochen</item>
+    </plurals>
+    <plurals name="ka_gbl_years">
+        <item quantity="one">%d Jahr</item>
+        <item quantity="other">%d Jahre</item>
+    </plurals>
+    <plurals name="ka_gbl_years_ago">
+        <item quantity="one">Vor einem Jahr</item>
+        <item quantity="other">Vor %1$s Jahren</item>
+    </plurals>
+    <plurals name="ka_manage_ads_likes_count_description">
+        <item quantity="one">%1$d Like</item>
+        <item quantity="other">%1$d Likes</item>
+    </plurals>
+    <plurals name="ka_manage_ads_views_count_description">
+        <item quantity="one">%1$d Besuche</item>
+        <item quantity="other">%1$d Besuchen</item>
+    </plurals>
+    <plurals name="ka_mb_string_n_conversations_removed">
+        <item quantity="one">%1$d Konversation entfernt</item>
+        <item quantity="other">%1$d Konversationen entfernt</item>
+    </plurals>
+    <plurals name="ka_payment_kyc_identity_selected_files_count_placeholder">
+        <item quantity="one">(%1$d von %2$d)</item>
+        <item quantity="other">(%1$d von %2$d)</item>
+    </plurals>
+    <plurals name="ka_plp_packages_badge">
+        <item quantity="one">%1$d Funktion</item>
+        <item quantity="other">%1$d Funktionen</item>
+    </plurals>
+    <plurals name="ka_plp_segmented_volume_picker_text">
+        <item quantity="one">Bis zu eine Anzeige</item>
+        <item quantity="other">Bis zu %1$d Anzeigen</item>
+    </plurals>
+    <plurals name="ka_post_ad_product_safety_attachments_count">
+        <item quantity="one">%1$d Anhang</item>
+        <item quantity="other">%1$d Anhänge</item>
+    </plurals>
+    <plurals name="ka_post_ad_product_safety_warnings_count">
+        <item quantity="one">%1$d Hinweis</item>
+        <item quantity="other">%1$d Hinweise</item>
+    </plurals>
+    <plurals name="ka_pro_booking_new_flow_tick_label_ad_count">
+        <item quantity="one">%1$d Anzeige</item>
+        <item quantity="other">%1$d Anzeigen</item>
+    </plurals>
+    <plurals name="ka_pro_features_available_features">
+        <item quantity="one">Noch 1 Sichtbarkeitsoption verfügbar</item>
+        <item quantity="other">Noch %1$s Sichtbarkeitsoptionen verfügbar</item>
+    </plurals>
+    <plurals name="ka_result_count">
+        <item quantity="one">Ergebnis</item>
+        <item quantity="other">Ergebnisse</item>
+    </plurals>
+    <plurals name="ka_saved_searches_notification_title">
+        <item quantity="one">Neues Suchergebnis</item>
+        <item quantity="other">Neue Suchergebnisse</item>
+    </plurals>
+    <plurals name="ka_user_profile_ad_count">
+        <item quantity="one">Anzeige</item>
+        <item quantity="other">Anzeigen</item>
+    </plurals>
+    <plurals name="ka_user_profile_historical_ad_count">
+        <item quantity="one">%1$s Anzeige gesamt</item>
+        <item quantity="other">%1$s Anzeigen gesamt</item>
+    </plurals>
+    <plurals name="ka_user_profile_live_ad_count">
+        <item quantity="one">%1$s Anzeige online</item>
+        <item quantity="other">%1$s Anzeigen online</item>
+    </plurals>
+    <plurals name="ka_vip_construction_units_title">
+        <item quantity="one">Alle %1$d Einheit in dem Projekt</item>
+        <item quantity="other">Alle %1$d Einheiten in dem Projekt</item>
+    </plurals>
+    <plurals name="ka_watchlist_compare_bottom_bar_message">
+        <item quantity="one">%1$d/%2$d Fahrzeug ausgewählt</item>
+        <item quantity="other">%1$d/%2$d Fahrzeuge ausgewählt</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
+    </plurals>
+</resources>

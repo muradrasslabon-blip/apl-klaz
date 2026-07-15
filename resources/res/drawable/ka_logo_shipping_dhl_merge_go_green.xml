@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:gravity="center"
+        android:id="@+id/logo_dhl"
+        android:drawable="@drawable/ka_logo_shipping_dhl"
+        android:right="28dp"/>
+    <item
+        android:gravity="center"
+        android:height="20dp"
+        android:width="20dp"
+        android:drawable="@drawable/ka_icon_gogreen_rgb_dark_green_1"/>
+</layer-list>

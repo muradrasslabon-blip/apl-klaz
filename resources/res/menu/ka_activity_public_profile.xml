@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/ic_24_line_share"
+        android:id="@+id/menu_share"
+        android:title="@string/ka_gbl_share_supplier"
+        app:iconTint="?attr/kds_comp_color_on_toolbar_interactive"
+        app:showAsAction="always"/>
+</menu>

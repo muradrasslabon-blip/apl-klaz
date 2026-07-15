@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#ff0c0c0b"
+        android:pathData="M3.58 3.14C2.8 2.88 2 3.46 2 4.28v13.58c0 0.51 0.33 0.97 0.82 1.13l8.8 2.94c0.25 0.08 0.51 0.08 0.76 0l8.8-2.94c0.49-0.16 0.82-0.62 0.82-1.13V4.28c0-0.82-0.8-1.4-1.58-1.14L12 5.94l-8.42-2.8ZM4 17.28V5.38l7 2.34v11.9l-7-2.34Zm9 2.33l7-2.33V5.38l-7 2.34v11.9Z"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="#ff0c0c0b"
+        android:pathData="M5.05 8.68c0.18-0.52 0.74-0.8 1.27-0.63l3 1c0.52 0.18 0.8 0.74 0.63 1.27-0.18 0.52-0.74 0.8-1.27 0.63l-3-1C5.16 9.77 4.88 9.2 5.05 8.68Z"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="#ff0c0c0b"
+        android:pathData="M5.05 11.68c0.18-0.52 0.74-0.8 1.27-0.63l3 1c0.52 0.18 0.8 0.74 0.63 1.27-0.18 0.52-0.74 0.8-1.27 0.63l-3-1c-0.52-0.18-0.8-0.74-0.63-1.27Z"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="#ff0c0c0b"
+        android:pathData="M5.05 14.68c0.18-0.52 0.74-0.8 1.27-0.63l3 1c0.52 0.18 0.8 0.74 0.63 1.27-0.18 0.52-0.74 0.8-1.27 0.63l-3-1c-0.52-0.18-0.8-0.74-0.63-1.27Z"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="#ff0c0c0b"
+        android:pathData="M18.95 8.68c-0.18-0.52-0.74-0.8-1.27-0.63l-3 1c-0.52 0.18-0.8 0.74-0.63 1.27 0.18 0.52 0.74 0.8 1.27 0.63l3-1c0.52-0.18 0.8-0.74 0.63-1.27Z"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="#ff0c0c0b"
+        android:pathData="M18.95 11.68c-0.18-0.52-0.74-0.8-1.27-0.63l-3 1c-0.52 0.18-0.8 0.74-0.63 1.27 0.18 0.52 0.74 0.8 1.27 0.63l3-1c0.52-0.18 0.8-0.74 0.63-1.27Z"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="#ff0c0c0b"
+        android:pathData="M18.95 14.68c-0.18-0.52-0.74-0.8-1.27-0.63l-3 1c-0.52 0.18-0.8 0.74-0.63 1.27 0.18 0.52 0.74 0.8 1.27 0.63l3-1c0.52-0.18 0.8-0.74 0.63-1.27Z"
+        android:fillType="evenOdd"/>
+</vector>

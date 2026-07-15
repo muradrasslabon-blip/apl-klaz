@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:id="@+id/manage_grid"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.recyclerview.widget.RecyclerView
+        android:scrollbarStyle="outsideOverlay"
+        android:id="@+id/recycler_view"
+        android:paddingBottom="@dimen/spacing_1x"
+        android:focusableInTouchMode="true"
+        android:clipToPadding="false"
+        android:descendantFocusability="beforeDescendants"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:listSelector="@android:color/transparent"/>
+    <TextView
+        android:textColor="@color/kds_sema_color_on_surface_nonessential"
+        android:gravity="center"
+        android:id="@+id/connectionError"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="@string/ka_gbl_network_error_tap_to_refresh"
+        android:contentDescription="@string/ka_gbl_error_network_title"/>
+</LinearLayout>

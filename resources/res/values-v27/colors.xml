@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kds_comp_color_navigation_bar">@color/kds_sema_color_background_subdued</color>
+</resources>

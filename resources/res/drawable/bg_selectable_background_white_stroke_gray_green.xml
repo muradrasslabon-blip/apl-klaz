@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="?android:attr/colorControlHighlight">
+    <item>
+        <selector>
+            <item
+                android:state_selected="true"
+                android:drawable="@drawable/bg_rounded_corners_white_stroke_green"/>
+            <item android:drawable="@drawable/bg_rounded_corners_white_stroke_gray"/>
+        </selector>
+    </item>
+</ripple>

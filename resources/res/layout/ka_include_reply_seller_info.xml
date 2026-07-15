@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/include_reply_seller_info_wrapper"
+    android:padding="@dimen/spacing_1x"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ebk.ui.custom_views.ProfilePictureView
+        android:id="@+id/reply_seller_info_profile_picture"
+        android:clickable="false"
+        android:layout_width="@dimen/ka_vip_store_image_width"
+        android:layout_height="@dimen/ka_vip_store_image_height"
+        android:layout_margin="@dimen/spacing_1x"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <TextView
+        android:ellipsize="end"
+        android:id="@+id/reply_seller_info_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_0_75x"
+        android:maxLines="1"
+        android:layout_marginStart="@dimen/spacing_1x"
+        app:layout_constraintStart_toEndOf="@+id/reply_seller_info_profile_picture"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/Text.Body.Large.Strong"/>
+    <TextView
+        android:textColor="@color/kds_sema_color_on_surface_nonessential"
+        android:ellipsize="end"
+        android:id="@+id/reply_seller_info_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_0_5x"
+        android:maxLines="1"
+        app:layout_constraintStart_toStartOf="@+id/reply_seller_info_title"
+        app:layout_constraintTop_toBottomOf="@+id/reply_seller_info_title"
+        style="@style/Text.Body.Regular"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

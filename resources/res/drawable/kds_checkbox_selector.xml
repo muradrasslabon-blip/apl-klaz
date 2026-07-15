@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:inset="@dimen/spacing_1x">
+    <selector
+        android:enterFadeDuration="@integer/material_motion_duration_medium_1"
+        android:exitFadeDuration="@integer/material_motion_duration_short_1">
+        <item
+            android:state_enabled="true"
+            android:state_checked="true"
+            android:drawable="@drawable/kds_checkbox_enabled_checked"/>
+        <item
+            android:state_enabled="true"
+            android:state_checked="false"
+            android:drawable="@drawable/kds_checkbox_enabled_unchecked"/>
+        <item
+            android:state_enabled="false"
+            android:state_checked="true"
+            android:drawable="@drawable/kds_checkbox_disabled_checked"/>
+        <item
+            android:state_enabled="false"
+            android:state_checked="false"
+            android:drawable="@drawable/kds_checkbox_disabled_unchecked"/>
+    </selector>
+</inset>

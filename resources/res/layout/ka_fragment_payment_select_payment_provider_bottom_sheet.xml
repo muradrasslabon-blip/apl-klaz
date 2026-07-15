@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ebk.design.android.bottom_sheet.BottomSheetContentLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/payment_provider_bottom_sheet_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <androidx.compose.ui.platform.ComposeView
+        android:id="@+id/compose_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</ebk.design.android.bottom_sheet.BottomSheetContentLayout>

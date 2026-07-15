@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="assume_strong_biometrics_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </array>
+    <array name="crypto_fingerprint_fallback_prefixes">
+    </array>
+    <array name="crypto_fingerprint_fallback_vendors">
+        <item>samsung</item>
+    </array>
+    <array name="delay_showing_prompt_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </array>
+    <array name="dev_options_design_spinner_entries">
+        <item>One</item>
+        <item>Two</item>
+        <item>Three</item>
+    </array>
+    <array name="exo_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>@string/exo_controls_playback_speed_normal</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </array>
+    <array name="exo_speed_multiplied_by_100">
+        <item>25</item>
+        <item>50</item>
+        <item>75</item>
+        <item>100</item>
+        <item>125</item>
+        <item>150</item>
+        <item>200</item>
+    </array>
+    <array name="hide_fingerprint_instantly_prefixes">
+        <item>SM-A50</item>
+        <item>SM-G973</item>
+        <item>SM-G975</item>
+        <item>SM-G977</item>
+        <item>SM-G770</item>
+        <item>SM-N970</item>
+        <item>SM-N971</item>
+        <item>SM-N975</item>
+        <item>SM-N976</item>
+        <item>SM-N770</item>
+        <item>SC-03L</item>
+        <item>SC-04L</item>
+        <item>SC-05L</item>
+        <item>SC-01M</item>
+        <item>SCV41</item>
+        <item>SCV42</item>
+        <item>SCV45</item>
+    </array>
+    <array name="ka_flag_ad_info_multi_step_body_ad">
+        <item>Du bekommst eine Bestätigung per E-Mail – außer, du hast die Meldung anonym eingereicht.</item>
+        <item>Wir prüfen die Meldung so schnell wie möglich.</item>
+        <item>Bei einem Verstoß ergreifen wir passende Maßnahmen, z.B. das Löschen der Anzeige oder in schweren Fällen eine Kontosperrung.</item>
+        <item>Du wirst über das Ergebnis per E-Mail informiert – außer, du hast die Meldung anonym eingereicht.</item>
+    </array>
+    <array name="ka_flag_ad_info_multi_step_body_conversation">
+        <item>Wir prüfen die Meldung so schnell wie möglich. Wir bitten um Verständnis, dass du zum Ausgang deiner Meldung keine Rückmeldung von uns erhalten wirst.</item>
+        <item>Bei einem Verstoß ergreifen wir passende Maßnahmen gegen den Nutzer, z.B. eine Verwarnung oder in schweren Fällen eine Kontosperrung.</item>
+    </array>
+    <array name="ka_months">
+        <item>Januar</item>
+        <item>Februar</item>
+        <item>März</item>
+        <item>April</item>
+        <item>Mai</item>
+        <item>Juni</item>
+        <item>Juli</item>
+        <item>August</item>
+        <item>September</item>
+        <item>Oktober</item>
+        <item>November</item>
+        <item>Dezember</item>
+    </array>
+    <array name="ka_months_with_no_selection">
+        <item>Beliebig</item>
+        <item>Januar</item>
+        <item>Februar</item>
+        <item>März</item>
+        <item>April</item>
+        <item>Mai</item>
+        <item>Juni</item>
+        <item>Juli</item>
+        <item>August</item>
+        <item>September</item>
+        <item>Oktober</item>
+        <item>November</item>
+        <item>Dezember</item>
+    </array>
+    <array name="ka_transaction_overview_buyer_benefits_descriptions">
+        <item>Wir wickeln deine Zahlung sicher ab. Deine Daten bleiben geschützt bei uns und werden nicht mit dem Verkäufer geteilt.</item>
+        <item>Verfolge dein Paket und prüfe den Artikel nach Erhalt. Wenn alles in Ordnung ist, erhält der Verkäufer sein Geld.</item>
+    </array>
+    <array name="ka_transaction_overview_buyer_benefits_titles">
+        <item>Risikofreie Bezahlung ohne Weitergabe der Bankdaten</item>
+        <item>Du erhältst den Artikel, der Verkäufer sein Geld</item>
+    </array>
+    <array name="ka_transaction_overview_seller_benefits_descriptions">
+        <item>Unser Verkäuferschutz garantiert, dass dein Geld sicher bei dir ankommt. Der Käufer zahlt die Gebühren für unseren Service.</item>
+        <item>Wir wickeln deine Zahlung sicher ab. Deine Daten bleiben geschützt bei uns und werden nicht mit dem Käufer geteilt.</item>
+        <item>Kein langes Hin und Her (mehr) - Dein Preis gilt und die Kommunikation wird auf das Wesentliche reduziert.</item>
+    </array>
+    <array name="ka_transaction_overview_seller_benefits_titles">
+        <item>100% kostenlos für dich</item>
+        <item>Sichere Bezahlung, deine Daten bleiben geschützt</item>
+        <item>Bequem und schnell verkaufen</item>
+    </array>
+</resources>

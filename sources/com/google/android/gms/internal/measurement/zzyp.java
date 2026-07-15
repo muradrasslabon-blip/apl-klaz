@@ -1,0 +1,35 @@
+package com.google.android.gms.internal.measurement;
+
+import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.concurrent.atomic.AtomicInteger;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes4.dex */
+final class zzyp {
+    private static final zzyf zza = new zzyo();
+    private final AtomicBoolean zzb = new AtomicBoolean();
+    private final AtomicInteger zzc = new AtomicInteger();
+
+    private zzyp() {
+    }
+
+    public static int zza(zzyq zzyqVar, zzyd zzydVar, zzzj zzzjVar) {
+        zzyp zzypVar = (zzyp) zza.zzb(zzydVar, zzzjVar);
+        int iIncrementAndGet = zzypVar.zzc.incrementAndGet();
+        if (zzyqVar == zzyq.zzc || !zzypVar.zzb.compareAndSet(false, true)) {
+            return -1;
+        }
+        try {
+            zzyqVar.zzb();
+            zzypVar.zzb.set(false);
+            zzypVar.zzc.addAndGet(-iIncrementAndGet);
+            return iIncrementAndGet - 1;
+        } catch (Throwable th) {
+            zzypVar.zzb.set(false);
+            throw th;
+        }
+    }
+
+    public /* synthetic */ zzyp(byte[] bArr) {
+    }
+}

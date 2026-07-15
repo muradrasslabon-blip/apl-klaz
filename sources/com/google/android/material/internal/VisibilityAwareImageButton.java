@@ -1,0 +1,40 @@
+package com.google.android.material.internal;
+
+import android.content.Context;
+import android.util.AttributeSet;
+import android.widget.ImageButton;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes4.dex */
+public class VisibilityAwareImageButton extends ImageButton {
+    public int a;
+
+    public VisibilityAwareImageButton(Context context, AttributeSet attributeSet, int i) {
+        super(context, attributeSet, i);
+        this.a = getVisibility();
+    }
+
+    public final void a(int i, boolean z) {
+        super.setVisibility(i);
+        if (z) {
+            this.a = i;
+        }
+    }
+
+    public final int getUserSetVisibility() {
+        return this.a;
+    }
+
+    @Override // android.widget.ImageView, android.view.View
+    public void setVisibility(int i) {
+        a(i, true);
+    }
+
+    public VisibilityAwareImageButton(Context context, AttributeSet attributeSet) {
+        this(context, attributeSet, 0);
+    }
+
+    public VisibilityAwareImageButton(Context context) {
+        this(context, null);
+    }
+}

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/kds_sema_color_background_subdued"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:id="@+id/design_settings_info"
+        android:background="@color/kds_sema_color_surface"
+        android:padding="@dimen/spacing_2x"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/ka_settings_design_info"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/Text.Body.Regular"/>
+    <RadioGroup
+        android:id="@+id/design_settings_radiogroup"
+        android:background="@color/kds_sema_color_surface"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@+id/design_settings_info">
+        <View style="@style/LayoutSeparatorHorizontal.Center16"/>
+        <RadioButton
+            android:id="@+id/design_settings_radio_system"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/spacing_1x"
+            android:layout_marginRight="@dimen/spacing_1x"
+            android:text="@string/ka_settings_design_option_system"
+            android:layout_marginHorizontal="@dimen/spacing_1x"/>
+        <View style="@style/LayoutSeparatorHorizontal.Center16"/>
+        <RadioButton
+            android:id="@+id/design_settings_radio_dark"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/spacing_1x"
+            android:layout_marginRight="@dimen/spacing_1x"
+            android:text="@string/ka_settings_design_option_dark"
+            android:layout_marginHorizontal="@dimen/spacing_1x"/>
+        <View style="@style/LayoutSeparatorHorizontal.Center16"/>
+        <RadioButton
+            android:id="@+id/design_settings_radio_light"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/spacing_1x"
+            android:layout_marginRight="@dimen/spacing_1x"
+            android:text="@string/ka_settings_design_option_light"
+            android:layout_marginHorizontal="@dimen/spacing_1x"/>
+        <View style="@style/LayoutSeparatorHorizontal.Center16"/>
+    </RadioGroup>
+</androidx.constraintlayout.widget.ConstraintLayout>

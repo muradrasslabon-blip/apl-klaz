@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:color="@color/kds_sema_color_on_surface"
+        android:alpha="@dimen/kds_sema_opacity_layer_rest"/>
+</selector>

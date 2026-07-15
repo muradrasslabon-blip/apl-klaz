@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.SplashScreen" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowLayoutInDisplayCutoutMode">1</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="isLightTheme">?android:attr/isLightTheme</item>
+    </style>
+    <style name="Base.Theme.SplashScreen.Light" parent="@style/Base.Theme.SplashScreen">
+    </style>
+    <style name="EbkNumberPickerNoDividerStyle" parent="@android:style/Widget.Material.NumberPicker">
+        <item name="android:selectionDividerHeight">0dp</item>
+    </style>
+    <style name="EbkNumberPickerStyle" parent="@android:style/Widget.Material.NumberPicker">
+        <item name="android:selectionDividerHeight">1dp</item>
+    </style>
+    <style name="EbkNumberPickerTheme" parent="@style/Text.Body.Large">
+        <item name="android:numberPickerStyle">@style/EbkNumberPickerStyle</item>
+        <item name="colorControlNormal">@color/kds_sema_color_utility_subdued</item>
+    </style>
+</resources>

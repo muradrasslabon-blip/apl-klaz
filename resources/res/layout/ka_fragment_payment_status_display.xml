@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ebk.ui.custom_views.progresslayout.EbkProgressFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/kds_sema_color_background_subdued"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView_payment_status_description"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/ka_tablet_aware_margins"
+        android:layout_marginRight="@dimen/ka_tablet_aware_margins"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+</ebk.ui.custom_views.progresslayout.EbkProgressFrameLayout>

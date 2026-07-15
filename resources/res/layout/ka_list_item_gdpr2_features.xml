@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/spacing_1x"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/spacing_1x"
+    android:layout_marginRight="@dimen/spacing_1x">
+    <View
+        android:layout_marginBottom="@dimen/spacing_1x"
+        style="@style/LayoutSeparatorHorizontal"/>
+    <TextView
+        android:textColor="@color/kds_sema_color_on_surface"
+        android:id="@+id/gdpr_footer_features_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

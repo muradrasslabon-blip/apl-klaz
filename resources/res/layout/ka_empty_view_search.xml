@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:id="@+id/empty_view_inner_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/spacing_1x"/>
+    <TextView
+        android:textColor="@color/kds_sema_color_on_surface_nonessential"
+        android:id="@+id/empty_view_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/spacing_0_5x"
+        android:text="@string/ka_my_ads_empty_search_text"
+        style="@style/Text.Body.Regular"/>
+    <ImageView
+        android:id="@+id/empty_image"
+        android:background="@drawable/bg_grey_dark_circle_filled"
+        android:padding="10dp"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="@dimen/spacing_2x"
+        android:layout_marginBottom="@dimen/spacing_1x"
+        android:contentDescription="@string/ka_srp_empty_srp"
+        app:srcCompat="@drawable/ic_24_line_search"/>
+    <TextView
+        android:textColor="@color/kds_sema_color_on_surface_nonessential"
+        android:id="@+id/empty_view_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/ka_my_ads_empty_search_title"
+        style="@style/Text.Body.Small"/>
+</LinearLayout>

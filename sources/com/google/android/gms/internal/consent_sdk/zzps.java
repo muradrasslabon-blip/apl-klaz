@@ -1,0 +1,27 @@
+package com.google.android.gms.internal.consent_sdk;
+
+import androidx.compose.material.c;
+import java.io.IOException;
+import java.util.Locale;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes3.dex */
+public final class zzps extends IOException {
+    /* JADX WARN: Illegal instructions before constructor call */
+    public zzps(long j, long j2, int i, Throwable th) {
+        Locale locale = Locale.US;
+        StringBuilder sbM = c.m("Pos: ", ", limit: ", j);
+        sbM.append(j2);
+        sbM.append(", len: ");
+        sbM.append(i);
+        super("CodedOutputStream was writing to a flat byte array and ran out of space.: ".concat(sbM.toString()), th);
+    }
+
+    public zzps() {
+        super("CodedOutputStream was writing to a flat byte array and ran out of space.");
+    }
+
+    public zzps(Throwable th) {
+        super("CodedOutputStream was writing to a flat byte array and ran out of space.", th);
+    }
+}

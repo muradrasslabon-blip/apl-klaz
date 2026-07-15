@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="140dp"
+    android:width="140dp"
+    android:viewportWidth="140"
+    android:viewportHeight="140">
+    <path
+        android:fillColor="#ffd9d9d9"
+        android:pathData="M49 26c0-2.76 2.24-5 5-5h74c2.76 0 5 2.24 5 5v64c0 2.76-2.24 5-5 5H54c-2.76 0-5-2.24-5-5V26Z"/>
+    <path
+        android:fillColor="#ffe29648"
+        android:pathData="M49 26c0-2.76 2.24-5 5-5h74c2.76 0 5 2.24 5 5v6H49v-6Z"/>
+    <path
+        android:fillColor="#ffc5c5c5"
+        android:pathData="M56 41.5c0-1.38 1.12-2.5 2.5-2.5h65c1.38 0 2.5 1.12 2.5 2.5v8c0 1.38-1.12 2.5-2.5 2.5h-65c-1.38 0-2.5-1.12-2.5-2.5v-8Z"/>
+    <path
+        android:fillColor="#ffc5c5c5"
+        android:pathData="M56 59.5c0-1.38 1.12-2.5 2.5-2.5h65c1.38 0 2.5 1.12 2.5 2.5v8c0 1.38-1.12 2.5-2.5 2.5h-65c-1.38 0-2.5-1.12-2.5-2.5v-8Z"/>
+    <path
+        android:fillColor="#ffd4d4d2"
+        android:pathData="M56 59.5c0-1.38 1.12-2.5 2.5-2.5H74v13H58.5c-1.38 0-2.5-1.12-2.5-2.5v-8Z"/>
+    <path
+        android:fillColor="#ffc5c5c5"
+        android:pathData="M56 77.5c0-1.38 1.12-2.5 2.5-2.5h65c1.38 0 2.5 1.12 2.5 2.5v8c0 1.38-1.12 2.5-2.5 2.5h-65c-1.38 0-2.5-1.12-2.5-2.5v-8Z"/>
+    <path
+        android:fillColor="#ffd4d4d2"
+        android:pathData="M56 77.5c0-1.38 1.12-2.5 2.5-2.5H74v13H58.5c-1.38 0-2.5-1.12-2.5-2.5v-8Z"/>
+    <path
+        android:fillColor="#ffd9d9d9"
+        android:pathData="M7 50.5c0-2.76 2.24-5 5-5h74c2.76 0 5 2.24 5 5v64c0 2.76-2.24 5-5 5H12c-2.76 0-5-2.24-5-5v-64Z"/>
+    <path
+        android:fillColor="#ff85b2d7"
+        android:pathData="M7 50.5c0-2.76 2.24-5 5-5h74c2.76 0 5 2.24 5 5v6H7v-6Z"/>
+    <path
+        android:fillColor="#ffc5c5c5"
+        android:pathData="M14 66c0-1.38 1.12-2.5 2.5-2.5h65c1.38 0 2.5 1.12 2.5 2.5v8c0 1.38-1.12 2.5-2.5 2.5h-65c-1.38 0-2.5-1.12-2.5-2.5v-8Z"/>
+    <path
+        android:fillColor="#ffb7b7b7"
+        android:pathData="M14 66c0-1.38 1.12-2.5 2.5-2.5H32v13H16.5c-1.38 0-2.5-1.12-2.5-2.5v-8Z"/>
+    <path
+        android:fillColor="#ffc5c5c5"
+        android:pathData="M14 84c0-1.38 1.12-2.5 2.5-2.5h65c1.38 0 2.5 1.12 2.5 2.5v8c0 1.38-1.12 2.5-2.5 2.5h-65c-1.38 0-2.5-1.12-2.5-2.5v-8Z"/>
+    <path
+        android:fillColor="#ffb7b7b7"
+        android:pathData="M14 84c0-1.38 1.12-2.5 2.5-2.5H32v13H16.5c-1.38 0-2.5-1.12-2.5-2.5v-8Z"/>
+    <path
+        android:fillColor="#ffc5c5c5"
+        android:pathData="M14 102c0-1.38 1.12-2.5 2.5-2.5h65c1.38 0 2.5 1.12 2.5 2.5v8c0 1.38-1.12 2.5-2.5 2.5h-65c-1.38 0-2.5-1.12-2.5-2.5v-8Z"/>
+    <path
+        android:fillColor="#ffb7b7b7"
+        android:pathData="M14 102c0-1.38 1.12-2.5 2.5-2.5H32v13H16.5c-1.38 0-2.5-1.12-2.5-2.5v-8Z"/>
+</vector>

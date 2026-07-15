@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include layout="@layout/ka_include_toolbar"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/gdpr_recycler_view"
+        android:paddingLeft="@dimen/spacing_1x"
+        android:paddingRight="@dimen/spacing_1x"
+        android:paddingBottom="@dimen/spacing_8x"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingHorizontal="@dimen/spacing_1x"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"/>
+    <com.google.android.material.button.MaterialButton
+        android:layout_gravity="bottom"
+        android:id="@+id/reset_gdpr_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/spacing_2x"
+        android:layout_marginRight="@dimen/spacing_2x"
+        android:layout_marginBottom="@dimen/spacing_1x"
+        android:text="@string/ka_dev_options_gdpr_reset"
+        android:layout_marginHorizontal="@dimen/spacing_2x"
+        style="@style/Button.Primary"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

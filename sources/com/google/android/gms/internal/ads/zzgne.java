@@ -1,0 +1,22 @@
+package com.google.android.gms.internal.ads;
+
+import java.io.File;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes3.dex */
+public final class zzgne implements zzimi {
+    private final zzimr zza;
+
+    private zzgne(zzimr zzimrVar) {
+        this.zza = zzimrVar;
+    }
+
+    public static zzgne zza(zzimr zzimrVar) {
+        return new zzgne(zzimrVar);
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzimx, com.google.android.gms.internal.ads.zzimw
+    public final /* bridge */ /* synthetic */ Object zzb() {
+        return new File(new File((File) this.zza.zzb(), "drgd"), "pmtd");
+    }
+}

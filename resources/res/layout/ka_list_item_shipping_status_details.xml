@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:background="@color/kds_sema_color_surface"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ebk.ui.payment.status.widgets.TimelineView
+        android:id="@+id/timeline_view_shipping_status"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        app:endLineColor="@color/kds_sema_color_primary"
+        app:lineOrientation="vertical"
+        app:lineStyle="normal"
+        app:lineWidth="@dimen/ka_shipping_tracking_timeline_line_width"
+        app:markerInCenter="false"
+        app:markerSize="@dimen/ka_shipping_tracking_timeline_marker_size"
+        app:startLineColor="@color/kds_sema_color_primary"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="@dimen/spacing_2x">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textColor="@color/kds_sema_color_on_surface_nonessential"
+            android:id="@+id/text_view_shipping_status_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_0_5x"
+            style="@style/Text.Body.Regular.Strong"/>
+        <ebk.design.android.custom_views.ParagraphTextView
+            android:textColor="@color/kds_sema_color_on_surface_nonessential"
+            android:id="@+id/paragraph_text_view_shipping_status_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_2x"
+            style="@style/Text.Body.Regular"/>
+    </LinearLayout>
+</LinearLayout>

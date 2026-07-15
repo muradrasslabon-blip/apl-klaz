@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ebk.design.android.bottom_sheet.BottomSheetContentLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/account_selection_bottom_sheet_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:animateLayoutChanges="true">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textColor="@color/kds_sema_color_on_surface"
+            android:gravity="start"
+            android:id="@+id/text_change_user_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/ka_username_changer_bottom_sheet_text"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            style="@style/Text.Body.Regular"/>
+        <ebk.design.android.custom_views.form_controls.FormInputSingleLine
+            android:id="@+id/text_input_username"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_2x"
+            android:hint="@string/ka_username_changer_bottom_sheet_hint"
+            app:endIconMode="clear_text"
+            app:layout_constraintTop_toBottomOf="@+id/text_change_user_text"/>
+        <Button
+            android:id="@+id/button_change_username"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_2x"
+            android:text="@string/ka_username_changer_bottom_sheet_save"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/text_input_username"
+            style="@style/Button.Primary"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ebk.design.android.bottom_sheet.BottomSheetContentLayout>

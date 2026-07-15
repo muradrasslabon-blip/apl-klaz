@@ -1,0 +1,24 @@
+package com.adyen.checkout.ui.core.internal.ui;
+
+import java.util.Iterator;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes.dex */
+public final class f {
+    public static g a(String str) {
+        Object next;
+        Iterator<E> it = g.d().iterator();
+        while (true) {
+            if (!it.hasNext()) {
+                next = null;
+                break;
+            }
+            next = it.next();
+            if (kotlin.jvm.internal.n.d(((g) next).name(), str)) {
+                break;
+            }
+        }
+        g gVar = (g) next;
+        return gVar == null ? g.DEFAULT : gVar;
+    }
+}

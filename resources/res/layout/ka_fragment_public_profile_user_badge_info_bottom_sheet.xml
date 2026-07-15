@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/dialog_layout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ebk.ui.custom_views.EbkViewPager
+        android:id="@+id/dialog_pager"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/spacing_2x"
+        android:layout_weight="1"/>
+    <me.relex.circleindicator.CircleIndicator
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/dialog_pager_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/ka_circle_indicator_height"
+        android:layout_marginTop="@dimen/spacing_1x"
+        android:layout_marginBottom="@dimen/spacing_2x"
+        style="@style/KdsAndroid.CircleIndicator"/>
+</LinearLayout>

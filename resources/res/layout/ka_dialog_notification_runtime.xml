@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_2x"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:gravity="center"
+        android:id="@+id/text_view_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/ka_notification_center_activity_title"
+        style="@style/Text.Title.3"/>
+    <View
+        android:id="@+id/view_separator"
+        android:layout_marginTop="@dimen/spacing_1x"
+        android:layout_marginBottom="@dimen/spacing_1x"
+        android:layout_marginVertical="@dimen/spacing_1x"
+        style="@style/LayoutSeparatorHorizontal"/>
+    <TextView
+        android:id="@+id/text_view_description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/ka_notification_description_dialog"
+        style="@style/Text.Body.Regular"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/button_ok"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_2x"
+        android:text="@string/ka_gbl_ok"
+        style="@style/Button.Secondary"/>
+</LinearLayout>

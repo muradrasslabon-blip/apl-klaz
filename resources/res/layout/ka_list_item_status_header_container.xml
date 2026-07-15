@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/kds_sema_color_surface"
+    android:paddingBottom="@dimen/spacing_2x"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/spacing_1x">
+    <include
+        android:id="@+id/include_status_header_top_section"
+        android:visibility="gone"
+        layout="@layout/ka_list_item_status_header_top_section"/>
+    <View
+        android:id="@+id/divider_top_section"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/spacing_2x"
+        style="@style/PaymentStatusStateSeparatorStyle"/>
+    <include
+        android:id="@+id/include_ad_details_container"
+        layout="@layout/ka_include_status_header_ad_details_container"/>
+    <View
+        android:id="@+id/divider_button_container"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/spacing_2x"
+        style="@style/PaymentStatusStateSeparatorStyle"/>
+    <include
+        android:id="@+id/include_button_container"
+        android:visibility="gone"
+        layout="@layout/ka_layout_payment_message_buttons_section"/>
+</LinearLayout>

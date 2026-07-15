@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="start|center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/post_ad_content_buy_now_container"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/spacing_1x"
+    android:layout_marginBottom="@dimen/spacing_3x">
+    <ebk.ui.custom_views.KaAnimatedSwitchView
+        android:id="@+id/make_offer_with_text_toggle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"/>
+    <TextView
+        android:id="@+id/make_offer_with_text_toggle_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/ka_cf_reply_switch_send_offer"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/spacing_1_5x"
+        style="@style/Text.Body"/>
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/make_offer_with_text_toggle_info"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:padding="@dimen/spacing_1x"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/spacing_1x"
+        app:srcCompat="@drawable/ic_16_line_info"
+        app:tint="@color/kds_sema_color_interactive"/>
+</LinearLayout>

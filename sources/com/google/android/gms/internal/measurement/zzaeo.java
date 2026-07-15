@@ -1,0 +1,18 @@
+package com.google.android.gms.internal.measurement;
+
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes4.dex */
+final class zzaeo {
+    public static final List zza(Object obj, long j) {
+        zzaef zzaefVar = (zzaef) zzagg.zzm(obj, j);
+        if (zzaefVar.zza()) {
+            return zzaefVar;
+        }
+        int size = zzaefVar.size();
+        zzaef zzaefVarZzg = zzaefVar.zzg(size == 0 ? 10 : size + size);
+        zzagg.zzn(obj, j, zzaefVarZzg);
+        return zzaefVarZzg;
+    }
+}

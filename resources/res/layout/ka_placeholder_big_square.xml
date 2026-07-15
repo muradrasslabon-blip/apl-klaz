@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:id="@+id/sponsored_ad_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:padding="@dimen/spacing_8x"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/ka_vip_google_native_ad_height"
+        android:layout_margin="@dimen/spacing_0_5x"
+        android:contentDescription="@string/ka_gbl_kleinanzeigen_logo"
+        app:srcCompat="@drawable/ka_kleinanzeigen_logo_vertical"
+        app:tint="@color/kds_sema_color_utility_subdued"/>
+</LinearLayout>

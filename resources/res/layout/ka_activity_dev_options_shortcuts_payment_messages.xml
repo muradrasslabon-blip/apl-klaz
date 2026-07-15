@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include layout="@layout/ka_include_toolbar"/>
+    <ebk.design.android.custom_views.form_controls.FormDropdown
+        android:textColor="@color/kds_sema_color_on_urgent"
+        android:layout_gravity="center"
+        android:id="@+id/drop_down_dev_options_payment_messages_type"
+        android:padding="@dimen/spacing_1x"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/ka_dev_options_shortcut_messages_pick_type"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/button_dev_options_payment_messages_show"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/spacing_1x"
+        android:text="@string/ka_dev_options_shortcut_messages_show"
+        style="@style/Button.Primary.Small"/>
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <ebk.design.android.custom_views.form_controls.FormInputMultiLine
+                android:id="@+id/edit_text_dev_options_payment_message_json"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/spacing_2x"
+                android:layout_marginRight="@dimen/spacing_2x"
+                android:hint="@string/dev_options_design_input_label"
+                android:layout_marginHorizontal="@dimen/spacing_2x"
+                app:counterEnabled="false"
+                app:hintEnabled="false"
+                app:lineCount="18"/>
+            <View style="@style/LayoutSeparatorHorizontal"/>
+            <LinearLayout
+                android:orientation="vertical"
+                android:id="@+id/layout_dev_option_payment_message_placeholder"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

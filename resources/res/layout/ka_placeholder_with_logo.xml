@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:id="@+id/sponsored_ad_container"
+    android:background="@color/kds_sema_color_surface"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:paddingLeft="@dimen/spacing_8x"
+        android:paddingTop="@dimen/spacing_2x"
+        android:paddingRight="@dimen/spacing_8x"
+        android:paddingBottom="@dimen/spacing_2x"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/spacing_0_5x"
+        android:adjustViewBounds="true"
+        android:contentDescription="@string/ka_gbl_kleinanzeigen_logo"
+        android:paddingHorizontal="@dimen/spacing_8x"
+        android:paddingVertical="@dimen/spacing_2x"
+        app:srcCompat="@drawable/ka_kleinanzeigen_logo_horizontal"
+        app:tint="@color/kds_sema_color_utility_subdued"/>
+</LinearLayout>

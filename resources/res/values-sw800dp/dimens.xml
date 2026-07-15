@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="filter_chip_max_width">240dp</dimen>
+    <dimen name="ka_margins_login">150dp</dimen>
+    <dimen name="ka_post_ad_image_thumbnail_height">144dp</dimen>
+    <dimen name="ka_tablet_aware_margins_authentication_pager">50dp</dimen>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/more"
+    app:startDestination="@+id/buScreen">
+    <fragment
+        android:label="BusinessHubFragment"
+        android:name="ebk.ui.bottom_nav.business_hub.BottomNavBusinessHubFragment"
+        android:id="@+id/buScreen">
+        <action
+            android:id="@+id/action_business_hub_to_listing"
+            app:destination="@+id/my"
+            app:popUpTo="@+id/more"/>
+        <action
+            android:id="@+id/action_business_hub_to_new_messages"
+            app:destination="@+id/new_messages"
+            app:popUpTo="@+id/more"/>
+    </fragment>
+</navigation>

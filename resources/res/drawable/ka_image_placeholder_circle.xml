@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center">
+        <shape android:shape="oval">
+            <stroke
+                android:width="1px"
+                android:color="@color/kds_sema_color_utility_nonessential"/>
+            <size
+                android:height="@dimen/ka_notification_list_icon_size"
+                android:width="@dimen/ka_notification_list_icon_size"/>
+        </shape>
+    </item>
+    <item
+        android:gravity="center"
+        android:height="@dimen/spacing_2x"
+        android:width="@dimen/spacing_2x"
+        android:drawable="@drawable/ic_40_line_image_placeholder"/>
+</layer-list>

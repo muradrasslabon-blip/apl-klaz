@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:height="64dp"
+        android:width="64dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/kds_sema_color_utility_subdued"/>
+        </shape>
+    </item>
+    <item
+        android:gravity="center"
+        android:height="32dp"
+        android:width="32dp"
+        android:drawable="@drawable/kds_no_image"/>
+</layer-list>

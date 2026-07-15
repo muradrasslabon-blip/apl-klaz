@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#f8c74d"
+        android:pathData="M12,24C18.6274,24 24,18.6274 24,12C24,5.3726 18.6274,0 12,0C5.3726,0 0,5.3726 0,12C0,18.6274 5.3726,24 12,24Z"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M18,13.5C18,15.5 16,19 12,19C8,19 6,15.5 6,13.5C6,13.5 8.687,14 12,14C15.314,14 18,13.5 18,13.5Z"
+        android:strokeColor="#4d4d4d"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="#4d4d4d"
+        android:pathData="M18,13.5C18,15.5 16,19 12,19C8,19 6,15.5 6,13.5C6,13.5 7.333,16 12,16C16.333,16 18,13.5 18,13.5Z"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="#e53238"
+        android:pathData="M16.1093,10.8658C16.0546,10.8561 15.9452,10.8368 15.9003,10.7714L14.3745,8.5468C14.2049,8.2293 14.1096,7.8098 14.1686,7.4751C14.2965,6.75 14.8971,6.2232 15.5733,6.2274C16.1401,6.2123 16.5833,6.578 16.788,7.0167C17.1304,6.6745 17.6622,6.5382 18.1994,6.6904C18.8363,6.9178 19.2205,7.6182 19.0926,8.3434C19.0238,8.7339 18.7908,9.0954 18.5326,9.28L16.338,10.8486C16.2734,10.8947 16.164,10.8754 16.1093,10.8658Z"
+        android:fillAlpha="0.6"/>
+    <path
+        android:fillColor="#e53238"
+        android:pathData="M7.8906,10.9975C7.8359,11.0072 7.7265,11.0265 7.662,10.9803L5.4674,9.4117C5.1993,9.1714 4.9663,8.8098 4.9073,8.4751C4.7795,7.75 5.1637,7.0495 5.8005,6.8222C6.328,6.6142 6.8696,6.8063 7.212,7.1485C7.4167,6.7098 7.8697,6.3998 8.4267,6.3591C9.1029,6.3549 9.7035,6.8817 9.8314,7.6069C9.9002,7.9974 9.8049,8.4168 9.6254,8.6785L8.0997,10.9031C8.0548,10.9686 7.9454,10.9879 7.8906,10.9975Z"
+        android:fillAlpha="0.6"/>
+</vector>

@@ -1,0 +1,29 @@
+package ebk.ui.search2.srp.entities;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes5.dex */
+public final class q0 extends ebk.ui.msgbox.messages.entities.view.q {
+    public final b0 b;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public q0(b0 b0Var) {
+        super(true);
+        b0Var.getClass();
+        this.b = b0Var;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof q0) && this.b == ((q0) obj).b;
+    }
+
+    public final int hashCode() {
+        return this.b.hashCode();
+    }
+
+    public final String toString() {
+        return "PosterType(selectedPosterType=" + this.b + ")";
+    }
+}

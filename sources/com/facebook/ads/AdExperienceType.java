@@ -1,0 +1,19 @@
+package com.facebook.ads;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes3.dex */
+public enum AdExperienceType {
+    AD_EXPERIENCE_TYPE_REWARDED("ad_experience_config_rewarded"),
+    AD_EXPERIENCE_TYPE_REWARDED_INTERSTITIAL("ad_experience_config_rewarded_interstitial"),
+    AD_EXPERIENCE_TYPE_INTERSTITIAL("ad_experience_config_interstitial");
+
+    private String adExperienceType;
+
+    AdExperienceType(String str) {
+        this.adExperienceType = str;
+    }
+
+    public String getAdExperienceType() {
+        return this.adExperienceType;
+    }
+}

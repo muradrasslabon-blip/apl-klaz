@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:fitsSystemWindows="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include layout="@layout/ka_include_toolbar"/>
+    <androidx.fragment.app.FragmentContainerView
+        android:name="ebk.ui.preferences.settings.settings_and_help.SettingsAndHelpFragment"
+        android:id="@+id/fragment_container_settings"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="@dimen/ka_tablet_aware_margins"
+        android:layout_marginEnd="@dimen/ka_tablet_aware_margins"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"/>
+    <FrameLayout
+        android:id="@+id/setting_loading_indicator"
+        android:background="@color/kds_sema_color_background"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <ProgressBar
+            android:layout_gravity="center"
+            android:layout_width="@dimen/ka_payment_profile_loading_indicator"
+            android:layout_height="@dimen/ka_payment_profile_loading_indicator"/>
+    </FrameLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="16dp"
+    android:width="17dp"
+    android:viewportWidth="17"
+    android:viewportHeight="16">
+    <path
+        android:fillColor="@color/kds_sema_color_surface"
+        android:pathData="M8.667,8m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"
+        android:strokeAlpha="0.8"
+        android:fillAlpha="0.8"/>
+    <path
+        android:fillColor="@color/kds_sema_color_on_surface_nonessential"
+        android:pathData="M6.197,4.47C5.904,4.177 5.429,4.177 5.136,4.47C4.843,4.763 4.843,5.237 5.136,5.53L7.606,8L5.136,10.47C4.843,10.763 4.843,11.237 5.136,11.53C5.429,11.823 5.904,11.823 6.197,11.53L8.667,9.061L11.136,11.53C11.429,11.823 11.904,11.823 12.197,11.53C12.49,11.237 12.49,10.763 12.197,10.47L9.727,8L12.197,5.53C12.49,5.237 12.49,4.763 12.197,4.47C11.904,4.177 11.429,4.177 11.136,4.47L8.667,6.939L6.197,4.47Z"
+        android:fillType="evenOdd"/>
+</vector>

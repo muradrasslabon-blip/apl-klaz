@@ -1,0 +1,26 @@
+package androidx.collection;
+
+import java.util.Arrays;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class k {
+    public static final float[] a;
+
+    static {
+        long[] jArr = y0.a;
+        int iD = y0.d(0);
+        int iMax = iD > 0 ? Math.max(7, y0.c(iD)) : 0;
+        if (iMax != 0) {
+            int i = ((iMax + 15) & (-8)) >> 3;
+            long[] jArr2 = new long[i];
+            Arrays.fill(jArr2, 0, i, -9187201950435737472L);
+            jArr = jArr2;
+        }
+        int i2 = iMax >> 3;
+        long j = 255 << ((iMax & 7) << 3);
+        jArr[i2] = (jArr[i2] & (~j)) | j;
+        float[] fArr = new float[iMax];
+        a = new float[0];
+    }
+}

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/kds_sema_color_background_subdued"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include
+        android:id="@+id/about_us_imprint"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/spacing_8x"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        layout="@layout/ka_item_account_setting"/>
+    <include
+        android:id="@+id/about_us_career"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/spacing_8x"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/about_us_imprint"
+        layout="@layout/ka_item_account_setting"/>
+    <include
+        android:id="@+id/about_us_accessibility_statement"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/spacing_8x"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/about_us_career"
+        layout="@layout/ka_item_account_setting"/>
+    <include
+        android:id="@+id/copyright"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/spacing_8x"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/about_us_accessibility_statement"
+        layout="@layout/ka_item_account_setting"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

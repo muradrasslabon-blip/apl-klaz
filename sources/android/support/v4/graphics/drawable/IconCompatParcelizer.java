@@ -1,0 +1,16 @@
+package android.support.v4.graphics.drawable;
+
+import androidx.core.graphics.drawable.IconCompat;
+import androidx.versionedparcelable.b;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes.dex */
+public final class IconCompatParcelizer extends androidx.core.graphics.drawable.IconCompatParcelizer {
+    public static IconCompat read(b bVar) {
+        return androidx.core.graphics.drawable.IconCompatParcelizer.read(bVar);
+    }
+
+    public static void write(IconCompat iconCompat, b bVar) {
+        androidx.core.graphics.drawable.IconCompatParcelizer.write(iconCompat, bVar);
+    }
+}

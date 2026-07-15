@@ -1,0 +1,17 @@
+package com.amazon.aps.ads.model;
+
+import com.amazon.aps.shared.util.ApsResult;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes.dex */
+public class ApsInitializationStatus {
+    ApsResult result;
+
+    public ApsInitializationStatus(ApsResult apsResult) {
+        this.result = apsResult;
+    }
+
+    public ApsResult getResult() {
+        return this.result;
+    }
+}

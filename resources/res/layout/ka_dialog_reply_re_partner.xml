@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:gravity="center"
+        android:id="@+id/reply_re_title_text_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/spacing_2x"
+        android:layout_marginTop="@dimen/spacing_2x"
+        android:layout_marginRight="@dimen/spacing_2x"
+        android:layout_marginBottom="@dimen/spacing_1x"
+        android:text="@string/ka_vip_re_partner_message_sent_title"
+        android:layout_marginHorizontal="@dimen/spacing_2x"
+        style="@style/Text.Title.4"/>
+    <View style="@style/LayoutSeparatorHorizontal.Center16"/>
+    <TextView
+        android:id="@+id/reply_re_text_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/spacing_2x"
+        android:layout_marginTop="@dimen/spacing_3x"
+        android:layout_marginRight="@dimen/spacing_2x"
+        android:layout_marginHorizontal="@dimen/spacing_2x"
+        style="@style/Text.Body"/>
+    <ImageView
+        android:id="@+id/reply_re_icon_image_view"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/ka_reply_to_seller_success_dialog_icon_size"
+        android:layout_marginTop="@dimen/spacing_2x"
+        android:contentDescription="@null"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/make_offer_success_headline_text_view"
+        app:srcCompat="@drawable/ka_important_information"/>
+    <com.google.android.material.button.MaterialButton
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/reply_re_close_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/spacing_2x"
+        android:layout_marginTop="@dimen/spacing_3x"
+        android:layout_marginRight="@dimen/spacing_2x"
+        android:layout_marginBottom="@dimen/spacing_2x"
+        android:text="@string/ka_gbl_close"
+        android:layout_marginHorizontal="@dimen/spacing_2x"
+        style="@style/Button.Tertiary"/>
+</LinearLayout>

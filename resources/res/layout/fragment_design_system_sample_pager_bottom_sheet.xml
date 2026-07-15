@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ebk.design.android.bottom_sheet.BottomSheetContentLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/fragment_design_system_sample_pager_bottom_sheet_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:actionLeftText="Action text from xml"
+    app:actionRightIcon="@drawable/ic_12_line_arrow_right"
+    app:actionRightText="Close"
+    app:primaryButtonIcon="@drawable/ic_16_line_checkmark"
+    app:primaryButtonStyle="@style/Button.Tertiary"
+    app:primaryButtonText="Primary button text from xml"
+    app:secondaryButtonIcon="@drawable/ic_16_line_dismiss"
+    app:secondaryButtonStyle="@style/Button.Ghost"
+    app:secondaryButtonText="Secondary button text from xml"
+    app:titleText="Title text from xml">
+    <androidx.recyclerview.widget.RecyclerView
+        android:orientation="vertical"
+        android:id="@+id/fragment_design_system_sample_pager_bottom_sheet_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/>
+</ebk.design.android.bottom_sheet.BottomSheetContentLayout>

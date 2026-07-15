@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:animateLayoutChanges="true">
+    <TextView
+        android:id="@+id/manage_top_ads_title"
+        android:paddingLeft="@dimen/spacing_2x"
+        android:paddingRight="@dimen/spacing_2x"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/ka_manage_ads_bottom_sheet_title"
+        android:paddingHorizontal="@dimen/spacing_2x"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/Text.Body.Regular"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/manage_top_ads_progress_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/manage_top_ads_title"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:orientation="vertical"
+        android:id="@+id/manage_cont_features_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/ka_match_constraint"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintHeight_default="wrap"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/manage_top_ads_title"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

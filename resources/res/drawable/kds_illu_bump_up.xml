@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="160dp"
+    android:width="220dp"
+    android:viewportWidth="220"
+    android:viewportHeight="160">
+    <group>
+        <path
+            android:fillColor="#ffd9d9d9"
+            android:pathData="M0 0h220v159.9H0z"/>
+        <path
+            android:fillColor="#ff33322e"
+            android:pathData="M0 0h10.73v159.9H0V0Z"/>
+        <path
+            android:fillColor="#ff33322e"
+            android:pathData="M209.27 0H220v159.9h-10.73V0Z"/>
+        <path
+            android:fillColor="#ffffffff"
+            android:pathData="M9-31.14h202v73.02H9v-73.02Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M17.62-24.7c0-1.18 0.96-2.15 2.15-2.15h81.88c1.2 0 2.16 0.97 2.16 2.15v60.14c0 1.18-0.97 2.14-2.16 2.14H19.77c-1.19 0-2.15-0.96-2.15-2.14V-24.7Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M108.11-23.62c0-1.78 1.45-3.23 3.24-3.23h46.86c1.79 0 3.23 1.45 3.23 3.23s-1.44 3.22-3.23 3.22h-46.86c-1.79 0-3.23-1.45-3.23-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M187.84-23.62c0-1.78 1.44-3.23 3.23-3.23h8.08c1.78 0 3.23 1.45 3.23 3.23s-1.45 3.22-3.23 3.22h-8.08c-1.79 0-3.23-1.45-3.23-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M108.11-12.89c0-1.78 1.45-3.22 3.24-3.22h87.8c1.78 0 3.23 1.44 3.23 3.22 0 1.78-1.45 3.23-3.23 3.23h-87.8c-1.79 0-3.23-1.45-3.23-3.23Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M108.11-2.15c0-1.78 1.45-3.22 3.24-3.22h46.86c1.79 0 3.23 1.44 3.23 3.22 0 1.78-1.44 3.22-3.23 3.22h-46.86c-1.79 0-3.23-1.44-3.23-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M108.11 8.6c0-1.79 1.45-3.23 3.24-3.23h30.16c1.79 0 3.23 1.44 3.23 3.22 0 1.78-1.44 3.22-3.23 3.22h-30.16c-1.79 0-3.23-1.44-3.23-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M152.82 8.6c0-1.79 1.45-3.23 3.24-3.23h38.78c1.78 0 3.23 1.44 3.23 3.22 0 1.78-1.44 3.22-3.23 3.22h-38.78c-1.79 0-3.24-1.44-3.24-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M108.11 19.33c0-1.78 1.45-3.22 3.24-3.22h30.16c1.79 0 3.23 1.44 3.23 3.22 0 1.78-1.44 3.22-3.23 3.22h-30.16c-1.79 0-3.23-1.44-3.23-3.22Z"/>
+        <path
+            android:fillColor="#ffffffff"
+            android:pathData="M9 114h202v73.02H9V114Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M17.62 120.44c0-1.18 0.96-2.14 2.15-2.14h81.88c1.2 0 2.16 0.96 2.16 2.14v60.14c0 1.18-0.97 2.14-2.16 2.14H19.77c-1.19 0-2.15-0.96-2.15-2.14v-60.14Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M108.11 121.52c0-1.78 1.45-3.22 3.24-3.22h46.86c1.79 0 3.23 1.44 3.23 3.22 0 1.78-1.44 3.22-3.23 3.22h-46.86c-1.79 0-3.23-1.44-3.23-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M187.84 121.52c0-1.78 1.44-3.22 3.23-3.22h8.08c1.78 0 3.23 1.44 3.23 3.22 0 1.78-1.45 3.22-3.23 3.22h-8.08c-1.79 0-3.23-1.44-3.23-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M108.11 132.25c0-1.77 1.45-3.22 3.24-3.22h87.8c1.78 0 3.23 1.45 3.23 3.22 0 1.78-1.45 3.23-3.23 3.23h-87.8c-1.79 0-3.23-1.45-3.23-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M108.11 143c0-1.79 1.45-3.23 3.24-3.23h46.86c1.79 0 3.23 1.44 3.23 3.22 0 1.78-1.44 3.22-3.23 3.22h-46.86c-1.79 0-3.23-1.44-3.23-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M108.11 153.73c0-1.78 1.45-3.22 3.24-3.22h30.16c1.79 0 3.23 1.44 3.23 3.22 0 1.78-1.44 3.22-3.23 3.22h-30.16c-1.79 0-3.23-1.44-3.23-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M152.82 153.73c0-1.78 1.45-3.22 3.24-3.22h38.78c1.78 0 3.23 1.44 3.23 3.22 0 1.78-1.44 3.22-3.23 3.22h-38.78c-1.79 0-3.24-1.44-3.24-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M108.11 164.47c0-1.78 1.45-3.22 3.24-3.22h30.16c1.79 0 3.23 1.44 3.23 3.22 0 1.78-1.44 3.22-3.23 3.22h-30.16c-1.79 0-3.23-1.44-3.23-3.22Z"/>
+        <path
+            android:fillColor="#ffffffff"
+            android:pathData="M9 41.78h202v73.02H9z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M17.62 48.23c0-1.19 0.96-2.15 2.15-2.15h81.88c1.2 0 2.16 0.96 2.16 2.15v60.13c0 1.19-0.97 2.15-2.16 2.15H19.77c-1.19 0-2.15-0.96-2.15-2.15V48.23Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M108.11 49.3c0-1.78 1.45-3.22 3.24-3.22h46.86c1.79 0 3.23 1.44 3.23 3.22 0 1.78-1.44 3.22-3.23 3.22h-46.86c-1.79 0-3.23-1.44-3.23-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M187.84 49.3c0-1.78 1.44-3.22 3.23-3.22h8.08c1.78 0 3.23 1.44 3.23 3.22 0 1.78-1.45 3.22-3.23 3.22h-8.08c-1.79 0-3.23-1.44-3.23-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M108.11 60.04c0-1.78 1.45-3.22 3.24-3.22h87.8c1.78 0 3.23 1.44 3.23 3.22 0 1.78-1.45 3.22-3.23 3.22h-87.8c-1.79 0-3.23-1.44-3.23-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M108.11 70.78c0-1.78 1.45-3.22 3.24-3.22h46.86c1.79 0 3.23 1.44 3.23 3.22 0 1.78-1.44 3.22-3.23 3.22h-46.86c-1.79 0-3.23-1.44-3.23-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M108.11 81.52c0-1.78 1.45-3.23 3.24-3.23h30.16c1.79 0 3.23 1.45 3.23 3.23 0 1.77-1.44 3.22-3.23 3.22h-30.16c-1.79 0-3.23-1.45-3.23-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M152.82 81.52c0-1.78 1.45-3.23 3.24-3.23h38.78c1.78 0 3.23 1.45 3.23 3.23 0 1.77-1.44 3.22-3.23 3.22h-38.78c-1.79 0-3.24-1.45-3.24-3.22Z"/>
+        <path
+            android:fillColor="#ffdddbd5"
+            android:pathData="M108.11 92.25c0-1.78 1.45-3.22 3.24-3.22h30.16c1.79 0 3.23 1.44 3.23 3.22 0 1.78-1.44 3.23-3.23 3.23h-30.16c-1.79 0-3.23-1.45-3.23-3.23Z"/>
+        <path
+            android:fillColor="#ffffffff"
+            android:pathData="M53.17 13.77L59.39 3l6.22 10.77h-5.14V76c2.66 0.5 4.67 2.84 4.67 5.65 0 3.17-2.58 5.74-5.75 5.74s-5.75-2.57-5.75-5.74c0-2.81 2.01-5.15 4.67-5.65V13.77h-5.14Z"
+            android:fillType="evenOdd"/>
+        <path
+            android:fillColor="#ff5a33ae"
+            android:pathData="M27.5 50a6.5 6.5 0 1 0 0 13 6.5 6.5 0 1 0 0-13z"/>
+        <path
+            android:fillColor="#ffffffff"
+            android:pathData="M28.27 52.7c-0.5-0.53-1.04-0.53-1.54 0l-2.32 2.33c-0.21 0.22-0.21 0.56 0 0.77 0.21 0.21 0.55 0.21 0.76 0l1.79-1.78v6.27c0 0.3 0.24 0.54 0.54 0.54 0.3 0 0.54-0.24 0.54-0.54v-6.27l1.79 1.78c0.2 0.21 0.55 0.21 0.76 0 0.21-0.21 0.21-0.55 0-0.77l-2.32-2.32Z"/>
+        <path
+            android:fillColor="#1a0c0c0b"
+            android:pathData="M9 115h202v45H9z"/>
+        <path
+            android:fillColor="#1a0c0c0b"
+            android:pathData="M9 0h202v42H9z"/>
+    </group>
+</vector>

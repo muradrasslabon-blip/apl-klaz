@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:background="@color/kds_sema_color_surface"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/spacing_2x"
+    android:layout_marginEnd="@dimen/spacing_2x">
+    <ebk.ui.payment.status.widgets.TimelineView
+        android:id="@+id/timeline_view_shipping_status"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        app:endLineColor="@color/kds_opacity_background_disabled"
+        app:lineOrientation="vertical"
+        app:lineStyle="normal"
+        app:lineWidth="@dimen/ka_payment_progress_timeline_line_width"
+        app:markerInCenter="false"
+        app:markerSize="@dimen/ka_payment_progress_timeline_marker_size"
+        app:startLineColor="@color/kds_opacity_background_disabled"/>
+    <LinearLayout
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="@dimen/spacing_2x">
+        <TextView
+            android:id="@+id/text_view_payment_progress_status_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_0_5x"
+            style="@style/Text.Body.Regular.Strong"/>
+        <ebk.design.android.custom_views.ParagraphTextView
+            android:id="@+id/paragraph_text_view_payment_progress_status_description"
+            android:paddingBottom="@dimen/spacing_2x"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="@dimen/text_line_spacing_extra_paragraph"
+            style="@style/Text.Body.Regular"/>
+        <View
+            android:id="@+id/view_bottom_space"
+            android:visibility="visible"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/spacing_2x"/>
+    </LinearLayout>
+</LinearLayout>

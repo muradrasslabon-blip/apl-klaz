@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/kds_sema_color_surface_subdued"
+    android:padding="@dimen/spacing_0_5x"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <CheckedTextView
+        android:ellipsize="marquee"
+        android:id="@+id/text1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_0_5x"
+        android:singleLine="true"
+        style="@style/Text.Body.Regular.Strong"/>
+    <TextView
+        android:textColor="@color/kds_sema_color_on_surface_nonessential"
+        android:id="@+id/description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_0_5x"
+        android:layout_marginBottom="@dimen/spacing_1x"
+        style="@style/Text.Body.Small"/>
+</LinearLayout>

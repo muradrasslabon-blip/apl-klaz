@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/ic_24_filled_send"
+        android:id="@+id/menu_send"
+        android:visible="false"
+        android:title="@string/ka_gbl_send"
+        app:iconTint="?attr/kds_comp_color_on_toolbar_interactive"
+        app:showAsAction="ifRoom"/>
+</menu>

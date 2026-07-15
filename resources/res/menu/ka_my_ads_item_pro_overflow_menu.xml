@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_view_profile"
+        android:title="@string/ka_manage_ads_menu_view_profile"/>
+    <item
+        android:id="@+id/menu_cont_top_ads"
+        android:title="@string/ka_manage_ads_menu_cont_top_ads"/>
+    <item
+        android:id="@+id/menu_cont_highlighted_ads"
+        android:title="@string/ka_manage_ads_menu_cont_highlighted_ads"/>
+    <item
+        android:id="@+id/menu_cont_prio_ads"
+        android:title="@string/ka_manage_ads_menu_cont_prio_ads"/>
+    <item
+        android:id="@+id/menu_showcase_ads"
+        android:title="@string/ka_manage_ads_menu_showcase_ads"/>
+    <item
+        android:id="@+id/menu_share_profile"
+        android:title="@string/ka_manage_ads_menu_share_profile"/>
+    <item
+        android:id="@+id/menu_profile_info"
+        android:title="@string/ka_manage_ads_menu_profile_info"/>
+</menu>

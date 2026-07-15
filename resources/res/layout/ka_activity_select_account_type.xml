@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include layout="@layout/ka_include_toolbar"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/ka_margins_login"
+        android:layout_marginRight="@dimen/ka_margins_login"
+        android:layout_marginHorizontal="@dimen/ka_margins_login"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/spacing_1x"
+            android:layout_marginTop="@dimen/spacing_2x"
+            android:layout_marginRight="@dimen/spacing_1x"
+            android:layout_marginBottom="@dimen/spacing_2x"
+            android:text="@string/ka_account_type_text"
+            style="@style/Text.Body.Large"/>
+        <RadioGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/spacing_1x">
+            <RadioButton
+                android:id="@+id/option_private"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ka_refine_search_option_private"/>
+            <RadioButton
+                android:id="@+id/option_commercial"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ka_refine_search_option_commercial"/>
+        </RadioGroup>
+        <com.google.android.material.button.MaterialButton
+            android:enabled="false"
+            android:id="@+id/select_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/spacing_1x"
+            android:text="@string/ka_gbl_done"
+            style="@style/Button.Primary"/>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

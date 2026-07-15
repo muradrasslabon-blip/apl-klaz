@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:paddingLeft="@dimen/spacing_3x"
+    android:paddingTop="@dimen/spacing_2x"
+    android:paddingRight="@dimen/spacing_3x"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingHorizontal="@dimen/spacing_3x">
+    <TextView
+        android:textColorLink="@color/kds_sema_color_interactive"
+        android:autoLink="web"
+        android:linksClickable="true"
+        android:id="@+id/text_view_description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/ka_ip_restricted_message"
+        android:textIsSelectable="true"
+        style="@style/Text.Body.Regular"/>
+</ScrollView>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.appbar.MaterialToolbar xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@+id/category_toolbar_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <ImageView
+            android:id="@+id/category_toolbar_back_image_view"
+            android:paddingLeft="@dimen/spacing_2x"
+            android:paddingRight="@dimen/spacing_2x"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:src="@drawable/abc_ic_ab_back_material"
+            android:scaleType="center"
+            app:tint="?attr/kds_comp_color_on_toolbar_interactive"/>
+        <TextView
+            android:textColor="@color/kds_sema_color_on_surface"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:id="@+id/category_toolbar_title_text_view"
+            android:paddingLeft="@dimen/spacing_2x"
+            android:paddingRight="@dimen/spacing_2x"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            style="@style/Text.Title.3"/>
+    </LinearLayout>
+</com.google.android.material.appbar.MaterialToolbar>

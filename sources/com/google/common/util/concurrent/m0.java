@@ -1,0 +1,7 @@
+package com.google.common.util.concurrent;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes4.dex */
+public abstract class m0 extends s {
+    public static final /* synthetic */ int a = 0;
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/store_profile_photo"
+        android:visibility="gone"
+        android:layout_width="@dimen/ka_vip_store_image_width"
+        android:layout_height="@dimen/ka_vip_store_image_height"
+        android:contentDescription="@string/ka_profile_picture"/>
+    <ImageView
+        android:id="@+id/empty_profile_picture_view"
+        android:visibility="gone"
+        android:layout_width="@dimen/ka_profile_picture_user_profile_size"
+        android:layout_height="@dimen/ka_profile_picture_user_profile_size"
+        android:src="@drawable/ic_24_filled_add"
+        android:contentDescription="@string/ka_plus_icon_description"
+        app:tint="@color/kds_sema_color_utility"/>
+    <TextView
+        android:textColor="@color/kds_sema_color_on_surface_subdued"
+        android:gravity="center"
+        android:id="@+id/user_profile_picture_view"
+        android:background="@drawable/bg_profile_picture_background_grey"
+        android:layout_width="@dimen/ka_vip_store_image_width"
+        android:layout_height="@dimen/ka_vip_store_image_height"
+        style="@style/Text.Title.3"/>
+</LinearLayout>

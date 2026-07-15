@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:drawable="@drawable/bg_divider_horizontal_full"
+        android:left="@dimen/spacing_2x"
+        android:right="@dimen/spacing_2x"/>
+</layer-list>

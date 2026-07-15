@@ -1,0 +1,94 @@
+package androidx.compose.material3.tokens;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes4.dex */
+public abstract class d {
+    public static final long A;
+    public static final long B;
+    public static final long C;
+    public static final long D;
+    public static final long E;
+    public static final long F;
+    public static final long G;
+    public static final long H;
+    public static final long I;
+    public static final long J;
+    public static final long K;
+    public static final long a;
+    public static final long b;
+    public static final long c;
+    public static final long d;
+    public static final long e;
+    public static final long f;
+    public static final long g;
+    public static final long h;
+    public static final long i;
+    public static final long j;
+    public static final long k;
+    public static final long l;
+    public static final long m;
+    public static final long n;
+    public static final long o;
+    public static final long p;
+    public static final long q;
+    public static final long r;
+    public static final long s;
+    public static final long t;
+    public static final long u;
+    public static final long v;
+    public static final long w;
+    public static final long x;
+    public static final long y;
+    public static final long z;
+
+    static {
+        long j2 = c0.o;
+        a = c0.c;
+        b = c0.k;
+        c = c0.E;
+        d = c0.q;
+        e = c0.e;
+        long j3 = c0.G;
+        f = j3;
+        g = c0.B;
+        long j4 = c0.D;
+        h = j4;
+        long j5 = c0.M;
+        i = j5;
+        j = c0.H;
+        long j6 = c0.J;
+        k = j6;
+        l = c0.z;
+        m = c0.P;
+        long j7 = c0.T;
+        n = j7;
+        o = c0.N;
+        long j8 = c0.Q;
+        p = j8;
+        q = c0.y;
+        long j9 = c0.w;
+        r = j9;
+        long j10 = c0.F;
+        s = j4;
+        t = j3;
+        u = j10;
+        v = c0.f;
+        long j11 = c0.L;
+        w = j6;
+        x = j5;
+        y = j11;
+        z = c0.m;
+        A = c0.i;
+        B = c0.j;
+        C = c0.l;
+        D = c0.g;
+        E = c0.n;
+        F = j2;
+        G = j9;
+        long j12 = c0.S;
+        H = j12;
+        I = j8;
+        J = j7;
+        K = j12;
+    }
+}

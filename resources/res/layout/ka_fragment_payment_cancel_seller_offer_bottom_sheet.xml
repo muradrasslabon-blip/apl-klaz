@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ebk.design.android.bottom_sheet.BottomSheetContentLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cancel_seller_offer_bottom_sheet_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:actionRightText="@string/ka_gbl_cancel"
+    app:handleEnabled="false"
+    app:titleText="@string/ka_payment_cancel_seller_offer_bottom_sheet_title">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ebk.design.android.custom_views.LoadingMaterialButton
+            android:id="@+id/button_withdraw_seller_offer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:buttonStyle="@style/Button.Primary"
+            app:buttonText="@string/ka_payment_cancel_seller_offer_bottom_sheet_withdraw"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_cancel_withdraw_seller_offer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_1x"
+            android:text="@string/ka_gbl_cancel"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/button_withdraw_seller_offer"
+            style="@style/Button.Secondary"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ebk.design.android.bottom_sheet.BottomSheetContentLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:inset="@dimen/spacing_1x">
+    <selector
+        android:enterFadeDuration="@integer/material_motion_duration_medium_1"
+        android:exitFadeDuration="@integer/material_motion_duration_short_1">
+        <item
+            android:state_enabled="true"
+            android:state_checked="true"
+            android:drawable="@drawable/ka_bg_radio_button_selected_error"/>
+        <item
+            android:state_enabled="true"
+            android:state_checked="false"
+            android:drawable="@drawable/ka_bg_radio_button_default_error"/>
+    </selector>
+</inset>

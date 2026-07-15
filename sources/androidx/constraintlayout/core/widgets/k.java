@@ -1,0 +1,48 @@
+package androidx.constraintlayout.core.widgets;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract /* synthetic */ class k {
+    public static final /* synthetic */ int[] a;
+
+    static {
+        int[] iArr = new int[c.values().length];
+        a = iArr;
+        try {
+            iArr[c.LEFT.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            a[c.RIGHT.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            a[c.TOP.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            a[c.BOTTOM.ordinal()] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            a[c.BASELINE.ordinal()] = 5;
+        } catch (NoSuchFieldError unused5) {
+        }
+        try {
+            a[c.CENTER.ordinal()] = 6;
+        } catch (NoSuchFieldError unused6) {
+        }
+        try {
+            a[c.CENTER_X.ordinal()] = 7;
+        } catch (NoSuchFieldError unused7) {
+        }
+        try {
+            a[c.CENTER_Y.ordinal()] = 8;
+        } catch (NoSuchFieldError unused8) {
+        }
+        try {
+            a[c.NONE.ordinal()] = 9;
+        } catch (NoSuchFieldError unused9) {
+        }
+    }
+}

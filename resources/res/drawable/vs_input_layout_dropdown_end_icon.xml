@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_checked="true"
+        android:id="@+id/dropdown_end_icon_expanded"
+        android:drawable="@drawable/kds_ic_arrow_up"/>
+    <item
+        android:id="@+id/dropdown_end_icon_collapsed"
+        android:drawable="@drawable/kds_ic_arrow_down"/>
+</animated-selector>

@@ -1,0 +1,30 @@
+package com.google.android.gms.auth.account;
+
+import android.accounts.Account;
+import android.os.Parcel;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes3.dex */
+public abstract class zza extends com.google.android.gms.internal.auth.zzb implements zzb {
+    public zza() {
+        super("com.google.android.gms.auth.account.IWorkAccountCallback");
+    }
+
+    @Override // com.google.android.gms.internal.auth.zzb
+    public final boolean zza(int i, Parcel parcel, Parcel parcel2, int i2) {
+        if (i != 1) {
+            if (i != 2) {
+                return false;
+            }
+            int i3 = com.google.android.gms.internal.auth.zzc.zza;
+            int i4 = parcel.readInt();
+            com.google.android.gms.internal.auth.zzc.zzb(parcel);
+            zzc(i4 != 0);
+        } else {
+            Account account = (Account) com.google.android.gms.internal.auth.zzc.zza(parcel, Account.CREATOR);
+            com.google.android.gms.internal.auth.zzc.zzb(parcel);
+            zzb(account);
+        }
+        return true;
+    }
+}

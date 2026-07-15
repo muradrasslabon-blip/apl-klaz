@@ -1,0 +1,17 @@
+package androidx.activity.result;
+
+import androidx.activity.result.contract.ActivityResultContract;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes.dex */
+public final class b {
+    public final ActivityResultCallback a;
+    public final ActivityResultContract b;
+
+    public b(ActivityResultContract activityResultContract, ActivityResultCallback activityResultCallback) {
+        activityResultCallback.getClass();
+        activityResultContract.getClass();
+        this.a = activityResultCallback;
+        this.b = activityResultContract;
+    }
+}

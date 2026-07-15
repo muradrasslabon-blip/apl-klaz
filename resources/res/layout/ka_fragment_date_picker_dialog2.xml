@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:id="@+id/title_text_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/spacing_2x"
+        android:layout_marginTop="@dimen/spacing_2x"
+        android:layout_marginRight="@dimen/spacing_2x"
+        android:layout_marginBottom="@dimen/spacing_2x"
+        android:layout_marginHorizontal="@dimen/spacing_2x"
+        android:layout_marginVertical="@dimen/spacing_2x"
+        style="@style/Text.Body.Large.Strong"/>
+    <View style="@style/LayoutSeparatorHorizontal"/>
+    <LinearLayout
+        android:layout_gravity="center"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <NumberPicker
+            android:theme="@style/EbkNumberPickerTheme"
+            android:id="@+id/day_number_picker"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/spacing_2x"/>
+        <NumberPicker
+            android:theme="@style/EbkNumberPickerTheme"
+            android:id="@+id/month_number_picker"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/spacing_2x"/>
+        <NumberPicker
+            android:theme="@style/EbkNumberPickerTheme"
+            android:id="@+id/year_number_picker"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <View style="@style/LayoutSeparatorHorizontal"/>
+</LinearLayout>

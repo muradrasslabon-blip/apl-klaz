@@ -1,0 +1,40 @@
+package com.google.android.gms.internal.auth;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes3.dex */
+final /* synthetic */ class zzhq {
+    static final /* synthetic */ int[] zza;
+
+    static {
+        int[] iArr = new int[7];
+        zza = iArr;
+        try {
+            iArr[3] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            zza[4] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            zza[2] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            zza[5] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            zza[6] = 5;
+        } catch (NoSuchFieldError unused5) {
+        }
+        try {
+            zza[0] = 6;
+        } catch (NoSuchFieldError unused6) {
+        }
+        try {
+            zza[1] = 7;
+        } catch (NoSuchFieldError unused7) {
+        }
+    }
+}

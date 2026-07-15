@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <FrameLayout
+        android:id="@+id/container_virtual_tour_indicator"
+        android:background="@drawable/kds_opacity_dim_content_overlay"
+        android:padding="@dimen/spacing_0_5x"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textColor="@color/kds_sema_color_on_inverse_surface"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/ka_vip_360_tour"
+            android:maxLines="1"
+            android:includeFontPadding="false"
+            android:drawablePadding="@dimen/spacing_0_5x"
+            app:drawableStartCompat="@drawable/ic_360_degree"
+            style="@style/Text.Body.Small"/>
+    </FrameLayout>
+    <FrameLayout
+        android:id="@+id/container_video_indicator"
+        android:background="@drawable/kds_opacity_dim_content_overlay"
+        android:padding="@dimen/spacing_0_5x"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textColor="@color/kds_sema_color_on_inverse_surface"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/ka_vip_video"
+            android:includeFontPadding="false"
+            android:drawablePadding="@dimen/spacing_0_5x"
+            app:drawableStartCompat="@drawable/ic_16_line_play"
+            style="@style/Text.Body.Small"/>
+    </FrameLayout>
+</FrameLayout>

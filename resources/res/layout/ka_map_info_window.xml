@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/bg_map_marker_bubble"
+    android:paddingBottom="@dimen/spacing_1_5x"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textColor="@color/kds_sema_color_on_inverse_surface"
+        android:id="@+id/text_view_address"
+        android:paddingLeft="@dimen/spacing_1x"
+        android:paddingTop="@dimen/spacing_0_5x"
+        android:paddingRight="@dimen/spacing_1x"
+        android:paddingBottom="@dimen/spacing_0_5x"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="@dimen/spacing_1x"
+        android:paddingVertical="@dimen/spacing_0_5x"
+        style="@style/Text.Body.Small"/>
+</FrameLayout>

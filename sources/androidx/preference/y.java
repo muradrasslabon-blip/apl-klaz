@@ -1,0 +1,20 @@
+package androidx.preference;
+
+import android.R;
+
+/* JADX INFO: loaded from: classes.dex */
+public abstract class y {
+    public static final int[] a = {R.attr.selectableItemBackground, com.ebay.kleinanzeigen.R.attr.selectableItemBackground};
+    public static final int[] b = {R.attr.summaryOn, R.attr.summaryOff, R.attr.disableDependentsState, com.ebay.kleinanzeigen.R.attr.disableDependentsState, com.ebay.kleinanzeigen.R.attr.summaryOff, com.ebay.kleinanzeigen.R.attr.summaryOn};
+    public static final int[] c = {R.attr.dialogTitle, R.attr.dialogMessage, R.attr.dialogIcon, R.attr.positiveButtonText, R.attr.negativeButtonText, R.attr.dialogLayout, com.ebay.kleinanzeigen.R.attr.dialogIcon, com.ebay.kleinanzeigen.R.attr.dialogLayout, com.ebay.kleinanzeigen.R.attr.dialogMessage, com.ebay.kleinanzeigen.R.attr.dialogTitle, com.ebay.kleinanzeigen.R.attr.negativeButtonText, com.ebay.kleinanzeigen.R.attr.positiveButtonText};
+    public static final int[] d = {com.ebay.kleinanzeigen.R.attr.useSimpleSummaryProvider};
+    public static final int[] e = {R.attr.entries, R.attr.entryValues, com.ebay.kleinanzeigen.R.attr.entries, com.ebay.kleinanzeigen.R.attr.entryValues, com.ebay.kleinanzeigen.R.attr.useSimpleSummaryProvider};
+    public static final int[] f = {R.attr.entries, R.attr.entryValues, com.ebay.kleinanzeigen.R.attr.entries, com.ebay.kleinanzeigen.R.attr.entryValues};
+    public static final int[] g = {R.attr.icon, R.attr.persistent, R.attr.enabled, R.attr.layout, R.attr.title, R.attr.selectable, R.attr.key, R.attr.summary, R.attr.order, R.attr.widgetLayout, R.attr.dependency, R.attr.defaultValue, R.attr.shouldDisableView, R.attr.fragment, R.attr.singleLineTitle, R.attr.iconSpaceReserved, com.ebay.kleinanzeigen.R.attr.allowDividerAbove, com.ebay.kleinanzeigen.R.attr.allowDividerBelow, com.ebay.kleinanzeigen.R.attr.defaultValue, com.ebay.kleinanzeigen.R.attr.dependency, com.ebay.kleinanzeigen.R.attr.enableCopying, com.ebay.kleinanzeigen.R.attr.enabled, com.ebay.kleinanzeigen.R.attr.fragment, com.ebay.kleinanzeigen.R.attr.icon, com.ebay.kleinanzeigen.R.attr.iconSpaceReserved, com.ebay.kleinanzeigen.R.attr.isPreferenceVisible, com.ebay.kleinanzeigen.R.attr.key, com.ebay.kleinanzeigen.R.attr.layout, com.ebay.kleinanzeigen.R.attr.order, com.ebay.kleinanzeigen.R.attr.persistent, com.ebay.kleinanzeigen.R.attr.selectable, com.ebay.kleinanzeigen.R.attr.shouldDisableView, com.ebay.kleinanzeigen.R.attr.singleLineTitle, com.ebay.kleinanzeigen.R.attr.summary, com.ebay.kleinanzeigen.R.attr.title, com.ebay.kleinanzeigen.R.attr.widgetLayout};
+    public static final int[] h = {R.attr.layout, R.attr.divider, R.attr.dividerHeight, com.ebay.kleinanzeigen.R.attr.allowDividerAfterLastItem};
+    public static final int[] i = {R.attr.orderingFromXml, com.ebay.kleinanzeigen.R.attr.initialExpandedChildrenCount, com.ebay.kleinanzeigen.R.attr.orderingFromXml};
+    public static final int[] j = {R.attr.maxWidth, R.attr.maxHeight, com.ebay.kleinanzeigen.R.attr.maxHeight, com.ebay.kleinanzeigen.R.attr.maxWidth};
+    public static final int[] k = {R.attr.layout, R.attr.max, com.ebay.kleinanzeigen.R.attr.adjustable, com.ebay.kleinanzeigen.R.attr.min, com.ebay.kleinanzeigen.R.attr.seekBarIncrement, com.ebay.kleinanzeigen.R.attr.showSeekBarValue, com.ebay.kleinanzeigen.R.attr.updatesContinuously};
+    public static final int[] l = {R.attr.summaryOn, R.attr.summaryOff, R.attr.disableDependentsState, R.attr.switchTextOn, R.attr.switchTextOff, com.ebay.kleinanzeigen.R.attr.disableDependentsState, com.ebay.kleinanzeigen.R.attr.summaryOff, com.ebay.kleinanzeigen.R.attr.summaryOn, com.ebay.kleinanzeigen.R.attr.switchTextOff, com.ebay.kleinanzeigen.R.attr.switchTextOn};
+    public static final int[] m = {R.attr.summaryOn, R.attr.summaryOff, R.attr.disableDependentsState, R.attr.switchTextOn, R.attr.switchTextOff, com.ebay.kleinanzeigen.R.attr.disableDependentsState, com.ebay.kleinanzeigen.R.attr.summaryOff, com.ebay.kleinanzeigen.R.attr.summaryOn, com.ebay.kleinanzeigen.R.attr.switchTextOff, com.ebay.kleinanzeigen.R.attr.switchTextOn};
+}

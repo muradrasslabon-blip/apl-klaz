@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/kds_sema_color_background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ebk.ui.custom_views.EBKEmptyView
+        android:id="@+id/saved_searches_empty_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <ebk.ui.custom_views.EbkSwipeRefreshLayout
+        android:id="@+id/swipe_refresh_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <androidx.recyclerview.widget.RecyclerView
+            android:scrollbarStyle="outsideOverlay"
+            android:id="@+id/saved_searches_recycler_view"
+            android:paddingBottom="@dimen/spacing_1x"
+            android:scrollbars="vertical"
+            android:clipToPadding="false"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:listSelector="@android:color/transparent"/>
+    </ebk.ui.custom_views.EbkSwipeRefreshLayout>
+</LinearLayout>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge>
+    <ebk.design.android.custom_views.rich_editor.RichEditText style="@style/FormEditText.Rich"/>
+</merge>

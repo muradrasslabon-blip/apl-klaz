@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="@dimen/spacing_2x"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/delete_account_illustration"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_8x"
+        android:src="@drawable/ka_kleinanzeigen_logo_horizontal"
+        android:contentDescription="@string/ka_settings_delete_account"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <TextView
+        android:id="@+id/delete_account_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_8x"
+        android:text="@string/ka_settings_delete_account_success_title"
+        app:layout_constraintTop_toBottomOf="@+id/delete_account_illustration"
+        style="@style/Text.Title.3"/>
+    <TextView
+        android:id="@+id/delete_account_body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_2x"
+        android:text="@string/ka_settings_delete_account_success_body"
+        app:layout_constraintTop_toBottomOf="@+id/delete_account_title"
+        style="@style/Text.Body.Regular"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/to_start_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_2x"
+        android:text="@string/ka_settings_delete_account_back_to_start"
+        app:layout_constraintTop_toBottomOf="@+id/delete_account_body"
+        style="@style/Button.Primary"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

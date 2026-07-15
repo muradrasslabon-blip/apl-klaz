@@ -1,0 +1,35 @@
+package com.facebook.ads.internal.api;
+
+import android.view.View;
+import com.facebook.ads.MediaViewVideoRenderer;
+import com.facebook.ads.VideoStartReason;
+
+/* JADX INFO: compiled from: r8-map-id-c14cbe1d17976b430fc06e39085cab0c13fe435ce6db7f2610cd557b57b51af9 */
+/* JADX INFO: loaded from: classes3.dex */
+public interface MediaViewVideoRendererApi extends AdComponentViewApiProvider {
+    void destroy();
+
+    void disengageSeek(VideoStartReason videoStartReason);
+
+    void engageSeek();
+
+    int getCurrentTimeMs();
+
+    int getDuration();
+
+    View getVideoView();
+
+    float getVolume();
+
+    void initialize(AdViewConstructorParams adViewConstructorParams, MediaViewVideoRenderer mediaViewVideoRenderer);
+
+    void pause(boolean z);
+
+    void play(VideoStartReason videoStartReason);
+
+    void seekTo(int i);
+
+    void setVolume(float f);
+
+    boolean shouldAutoplay();
+}

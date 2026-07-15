@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include layout="@layout/ka_include_toolbar"/>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/CardStyle.ListItem">
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_dialogs_ces"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_shortcut_dialog_ces"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_dialogs_rate"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_shortcut_dialog_rate"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_dialogs_ipblocked"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_shortcut_dialog_ipblocked"/>
+                <View style="@style/LayoutSeparatorHorizontal"/>
+                <TextView
+                    android:textColor="@color/kds_sema_color_on_surface"
+                    android:layout_gravity="center"
+                    android:id="@+id/dev_options_dialogs_ipblocked_fallback"
+                    android:background="?attr/selectableItemBackground"
+                    android:padding="@dimen/spacing_2x"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ka_dev_options_shortcut_dialog_ipblocked_fallback"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </ScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
